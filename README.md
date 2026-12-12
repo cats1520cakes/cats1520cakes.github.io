@@ -1,4 +1,8 @@
-# Haoqi He — AI-native Academic Homepage
+# Haoqi He — Academic Homepage
+
+The homepage, publications and CV use [WowPage v1](https://github.com/WD7ang/WowPage/tree/7074910126c17702773cc570284e3461173a58c7) by Yue Su and Weidong Tang ([MIT](LICENSE-WowPage)). Its Sass partials are namespaced under `_sass/wowpage` and use the existing Academic Pages vendor libraries. The homepage omits the optional greeting and its remote font. The template reads profile sections from `_data/home` and both publication views from `_publications`. Mark an entry `selected: true` to feature it. Only supply a figure when an original is available.
+
+The Q-Detection preview renders the [original diagram](https://github.com/cats1520cakes/Q-Detection-A-Quantum-Classical-Hybrid-Poisoning-Attack-Detection-Method/blob/main/qdetection.drawio.pdf) at full page size.
 
 This repository preserves the existing Academic Pages/Jekyll site and adds a Cloudflare Worker research interface. Static pages and `/api/*` ship as one Cloudflare Workers deployment; the browser never receives a model-provider credential.
 

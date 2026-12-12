@@ -1,22 +1,12 @@
 ---
-layout: academic
+layout: single
 title: "Publications"
 permalink: /publications/
+author_profile: true
+wowpage: true
+stylesheets:
+  - /assets/css/home.css
 ---
 
 <p>See also my <a href="{{ site.author.googlescholar | escape }}">Google Scholar profile</a>.</p>
-{% assign papers = site.publications | sort: 'date' | reverse %}
-{% assign published = papers | where_exp: "item", "item.category != 'manuscripts'" | group_by_exp: "item", "item.date | date: '%Y'" %}
-{% for year in published %}
-  <section>
-    <h2>{{ year.name }}</h2>
-    {% for paper in year.items %}{% include paper.html paper=paper %}{% endfor %}
-  </section>
-{% endfor %}
-{% assign preprints = papers | where: 'category', 'manuscripts' %}
-{% if preprints.size > 0 %}
-  <section>
-    <h2>Preprints</h2>
-    {% for paper in preprints %}{% include paper.html paper=paper %}{% endfor %}
-  </section>
-{% endif %}
+{% include home/publications.html archive=true %}

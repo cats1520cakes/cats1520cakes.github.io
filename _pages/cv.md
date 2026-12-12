@@ -1,15 +1,18 @@
 ---
-layout: academic
+layout: single
+wowpage: true
+author_profile: true
+stylesheets:
+  - /assets/css/home.css
 title: "Curriculum Vitae"
 permalink: /cv/
-author_profile: true
 redirect_from:
   - /resume
 ---
 
 ## Research Focus
 
-LLM post-training, agentic reinforcement learning, verifier-aware agent harnesses, agent security, model-native safety, and trustworthy AI.
+I work on language model post-training, reinforcement learning for agents, and the safety of tool use.
 
 ## Experience
 
@@ -19,14 +22,16 @@ LLM post-training, agentic reinforcement learning, verifier-aware agent harnesse
 **ByteDance** — AI Safety<br>
 *September 2025–June 2026*
 
-Research on agent evaluation and adversarial failure modes, including judge/grader design, verifier-aware harnesses, prompt injection, tool-use safety, and untrusted context.
+I evaluated how agents respond to prompt injection and untrusted tool outputs.
 
 ## Education
 
 **Sun Yat-sen University (SYSU)** — B.Eng. in Cybersecurity<br>
 *2022–June 2026 · Shenzhen, China*
 
-## Selected Publications
+## Publications
+
+[Full list with papers and citations](/publications/)
 
 - **Q-Detection: A Quantum-Classical Hybrid Poisoning Attack Detection Method**<br>
   Haoqi He, Xiaokai Lin, Jiancai Chen, Yan Xiao. *IJCAI 2025*, pp. 5327–5335.<br>
@@ -52,8 +57,8 @@ Research on agent evaluation and adversarial failure modes, including judge/grad
 
 ## Selected Research Systems
 
-- **FrontierRiskWorld** — ongoing verifier-aware research on selective risk scoring, evidence guards, routing, and real-execution fallback. Public claims remain bounded to released evidence.
-- **REPCORE** — ongoing work in the post-training and agent-safety portfolio; detailed results are withheld pending a citable public artifact.
+- **FrontierRiskWorld** — when an agent should verify a risk estimate by running a tool.
+- **REPCORE** — ongoing research on post-training for agent safety.
 - **Q-Detection** — poisoning-sample detection under label manipulation and backdoor settings.
 - **ECCC** — edge-cloud privacy architecture for code agents.
 

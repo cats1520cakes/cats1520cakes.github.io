@@ -1,34 +1,4 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-#
-# NOTE that only one of the CV options should be selected, the first is for the
-#      Markdown formatted page while the second is generated using JSON.
-
 main:
-  - title: "Publications"
-    url: /publications/
-
-  - title: "CV"
-    url: /cv/
-
-  - title: "Research Agent"
-    footer: true
-    url: /agent/
-
-  - title: "Game"
-    footer: true
-    url: /game/
-
-  - title: "Daily News"
-    footer: true
-    url: /news/
-
-academic:
-  - title: About
-    url: /#about
   - title: News
     url: /#news
   - title: Publications
@@ -41,3 +11,13 @@ academic:
     url: /#awards
   - title: CV
     url: /cv/
+
+footer:
+  - title: All Publications
+    url: /publications/
+  - title: Research Agent
+    url: /agent/
+  - title: Game
+    url: /game/
+  - title: Daily News
+    url: /news/

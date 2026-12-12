@@ -1,3 +1,6 @@
 <!-- start custom footer snippets -->
+{% for link in site.data.navigation.footer %}
+  <a href="{{ link.url | relative_url }}">{{ link.title }}</a> ·
+{% endfor %}
 <a href="/sitemap/">Sitemap</a>
 <!-- end custom footer snippets -->

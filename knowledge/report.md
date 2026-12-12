@@ -1,13 +1,13 @@
 # Knowledge Base Build Report
 
-Generated: 2026-12-12T17:32:08.380Z
-Corpus SHA-256: `774427a1399df52f5775ef161fa3fbafa81d7c5b809d8ba359bf07ac8f783a9d`
+Generated: 2026-12-12T17:51:30.601Z
+Corpus SHA-256: `6168817c711a73b32a40d1db0671735c3dd9905af21404ac4787aeff634da8d9`
 Chunks: 24
 
 ## Incremental update
 
-- Changed sources: `_pages/cv.md`, `_publications/2024-09-01-AAIM2024-QCUNET.md`, `_publications/2024-09-01-AAIM2024-TSPQUBOGNN.md`, `_publications/2025-03-20-HiQ-Lip.md`, `_publications/2025-03-20-Probabilistic-QSVM.md`, `_publications/2025-04-30-IJCAI2025-Q-Detection.md`, `_publications/2025-09-16-WiNLP@ENMLP2025-ECCC.md`
-- Reused sources: `knowledge/sources.json`
+- Changed sources: `_pages/cv.md`, `_publications/2024-09-01-AAIM2024-QCUNET.md`, `_publications/2024-09-01-AAIM2024-TSPQUBOGNN.md`, `_publications/2025-03-20-HiQ-Lip.md`, `_publications/2025-03-20-Probabilistic-QSVM.md`, `_publications/2025-04-30-IJCAI2025-Q-Detection.md`
+- Reused sources: `knowledge/sources.json`, `_publications/2025-09-16-WiNLP@ENMLP2025-ECCC.md`
 
 ## Evidence types
 

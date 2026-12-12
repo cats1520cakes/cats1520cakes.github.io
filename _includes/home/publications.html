@@ -1,0 +1,44 @@
+{% assign papers = site.publications | sort: 'date' | reverse %}
+{% assign me = site.name | prepend: '<strong>' | append: '</strong>' %}
+{% unless include.archive %}
+<h2 id="publications">Publications</h2>
+<div class="pub-button-container" aria-label="Publication view">
+  <button class="pub-button active" type="button" data-publication-filter="core" aria-pressed="true" aria-controls="core-publications">Core Publications</button>
+  <button class="pub-button" type="button" data-publication-filter="list" aria-pressed="false" aria-controls="full-publications">Full Publications List</button>
+</div>
+<div id="core-publications" class="publication-view" data-publication-view="core">
+  {% for paper in papers %}{% if paper.selected %}
+  <div class="publication-card">
+    <div class="media-card-content">
+      {% if paper.figure %}
+      <div class="pub-media-rotator">
+        <a href="{{ paper.figure | prepend: '/images/' | relative_url }}" class="image-popup">
+          <img src="{{ paper.figure | prepend: '/images/' | relative_url }}" alt="{{ paper.figure_alt | escape }}" loading="lazy">
+        </a>
+      </div>
+      {% endif %}
+      <div>
+        <strong>{{ paper.title }}</strong><br>
+        <i class="paper-authors">{{ paper.authors | escape | replace: site.name, me }}</i><br>
+        {% if paper.summary %}{{ paper.summary }}<br>{% endif %}
+        <b><i class="paper-venue">{{ paper.short_venue }}</i></b>
+        {% include home/links.html paper=paper featured=true %}
+      </div>
+    </div>
+  </div>
+  {% endif %}{% endfor %}
+</div>
+<noscript><a href="{{ '/publications/' | relative_url }}">Full Publications List</a></noscript>
+{% endunless %}
+{% unless include.archive %}<div id="full-publications" class="publication-view" data-publication-view="list" hidden>{% endunless %}
+  <ul class="full-publication-list">
+    {% for paper in papers %}
+    <li>
+      <span class="pub-list-badge">{{ paper.short_venue }}</span>
+      <span class="pub-list-title">{{ paper.title }}</span><br>
+      <span class="pub-list-authors">{{ paper.authors | escape | replace: site.name, me }}</span>
+      <span class="pub-list-links">{% include home/links.html paper=paper %}</span>
+    </li>
+    {% endfor %}
+  </ul>
+{% unless include.archive %}</div>{% endunless %}

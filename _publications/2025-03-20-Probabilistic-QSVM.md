@@ -13,4 +13,4 @@ citation: 'He, H., Xiao, Y. (2025). "Probabilistic Quantum SVM Training on Ising
 excerpt: 'A probabilistic QUBO formulation for SVM training on coherent Ising machines, with batching for limited qubit counts.'
 ---
 
-This preprint augments QUBO-based quantum SVM training with an energy-based probabilistic formulation, batching, and multi-batch ensembling. Reported results are bounded to the simulations, real-machine experiments, datasets, and baselines described in the manuscript.
+This preprint augments QUBO-based quantum SVM training with an energy-based probabilistic formulation, batching, and multi-batch ensembling.

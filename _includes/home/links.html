@@ -1,0 +1,10 @@
+{% assign work = include.paper %}
+<a href="{{ work.landing | default: work.paperurl }}"><em>[paper]</em></a>
+{% if work.pdf %}<a href="{{ work.pdf }}"><em>[pdf]</em></a>
+{% elsif work.paperurl contains '.pdf' or work.paperurl contains 'arxiv.org/pdf/' %}<a href="{{ work.paperurl }}"><em>[pdf]</em></a>{% endif %}
+{% if work.algorithm_page and work.pdf %}
+  {% if include.featured or page.collection == 'publications' %}<a href="{{ work.pdf }}#page={{ work.algorithm_page }}"><em>[algorithm]</em></a>{% endif %}
+{% endif %}
+{% if work.code %}<a href="{{ work.code }}"><em>[code]</em></a>{% endif %}
+{% if work.figure_source %}<a href="{{ work.figure_source }}"><em>[figure]</em></a>{% endif %}
+{% unless page.collection == 'publications' %}<a href="{{ work.url | relative_url }}#citation"><em>[cite]</em></a>{% endunless %}
