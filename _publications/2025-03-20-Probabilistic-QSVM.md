@@ -1,6 +1,9 @@
 ---
 title: "Probabilistic Quantum SVM Training on Ising Machine"
 collection: publications
+authors: "Haoqi He, Yan Xiao"
+short_venue: "arXiv 2025"
+landing: https://arxiv.org/abs/2503.16363
 category: manuscripts
 permalink: /publication/2025-probabilistic-qsvm
 date: 2025-03-20

@@ -14,6 +14,7 @@
 <link rel="manifest" href="{{ base_path }}/images/manifest.json"/>
 <link rel="icon" href="/images/favicon.ico"/>
 <meta name="theme-color" content="#ffffff"/>
+{% unless page.layout == "academic" %}
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 
 
@@ -27,3 +28,4 @@
 <style>
   .sidebar .author__urls li { white-space: normal; }
 </style>
+{% endunless %}

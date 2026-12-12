@@ -1,6 +1,10 @@
 ---
 title: "ECCC: Edge Code Cloak Coder for Privacy Code Agent"
 collection: publications
+authors: "Haoqi He, Wenzhi Xu, Ruoying Liu, Jiarui Tang, Bairu Li, Xiaokai Lin"
+short_venue: "WiNLP 2025"
+landing: https://aclanthology.org/2025.winlp-main.14/
+code: https://github.com/cats1520cakes/ECCC-Edge-Code-Cloak-Coder-for-Privacy-Preserving-Code-Agents
 category: conferences
 permalink: /publication/2025-eccc
 date: 2025-11-08

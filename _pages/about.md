@@ -1,72 +1,79 @@
 ---
-markdown: kramdown
+layout: academic
 permalink: /
-title: "Haoqi He's Page"
-author_profile: true
-redirect_from: 
+title: "Academic Homepage"
+excerpt: "Haoqi He (赫浩锜) studies language model post-training, agent safety, and quantum-classical optimization."
+redirect_from:
   - /about/
   - /about.html
 ---
-I am **Haoqi He (赫浩锜)**, a researcher at **Sangfor Innovation Research Institute**, working on **LLM post-training**, **agent safety**, and **trustworthy AI** — building systems that remain useful when tools, context, and evaluators are imperfect.
 
-Previously, I worked on **AI safety at ByteDance** (Sep 2025 – Jun 2026), with an emphasis on agents, evaluation, and adversarial failure modes. I completed my **B.Eng. in Cybersecurity** at **Sun Yat-sen University (SYSU)** in June 2026.
+<section id="about">
+  <h1>About Me</h1>
+  <p>I work on <strong>LLM post-training</strong> and <strong>agent safety</strong> at {{ site.author.employer }}. I study how agents learn from imperfect feedback and when they should verify tool outputs.</p>
+  <p>Previously, I worked on AI safety at ByteDance. I earned my B.Eng. in Cybersecurity from Sun Yat-sen University, where I studied quantum-classical methods for trustworthy machine learning.</p>
+</section>
 
----
+<section id="news">
+  <h2>News</h2>
+  <ul class="dates">
+    <li><time datetime="2026-07">Jul 2026</time><span>I joined {{ site.author.employer }}.</span></li>
+    <li><time datetime="2026-03">Mar 2026</time><span><a href="{{ site.baseurl }}/publication/2025-hiq-lip">HiQ-Lip</a> appeared in the proceedings of <strong>AAAI 2026</strong>.</span></li>
+    <li><time datetime="2025-11">Nov 2025</time><span>Our paper on privacy for coding agents, <a href="{{ site.baseurl }}/publication/2025-eccc">ECCC</a>, appeared at <strong>WiNLP 2025</strong>.</span></li>
+    <li><time datetime="2025-04">Apr 2025</time><span><a href="{{ site.baseurl }}/publication/2025-04-15-q-detection">Q-Detection</a> was accepted at <strong>IJCAI 2025</strong>.</span></li>
+  </ul>
+</section>
 
-## Research Interests
+<section id="publications">
+  <div class="section-heading">
+    <h2>Selected Publications</h2>
+    <a href="{{ site.baseurl }}/publications/">All publications <span aria-hidden="true">→</span></a>
+  </div>
+  {% assign selected = site.publications | where: "selected", true | sort: "date" | reverse %}
+  {% for paper in selected %}
+    {% include paper.html paper=paper featured=true %}
+  {% endfor %}
+</section>
 
-I study how language-model agents can learn and act under operational constraints: partial observability, untrusted context, fallible graders, tool failures, and limited verification budgets. My current emphasis connects post-training with the harness around the model — routers, judges, evidence guards, fallback execution, and evaluation.
+<section id="experience">
+  <h2>Experience &amp; Education</h2>
+  <ul class="history">
+    <li>
+      <h3>{{ site.author.employer }}</h3><span>Jul 2026 – Present</span>
+      <p>Researcher in LLM post-training and agent safety</p>
+    </li>
+    <li>
+      <h3>ByteDance</h3><span>Sep 2025 – Jun 2026</span>
+      <p>AI safety research on agent evaluation and adversarial failure modes</p>
+    </li>
+    <li>
+      <h3>Sun Yat-sen University</h3><span>2022 – Jun 2026</span>
+      <p>B.Eng. in Cybersecurity</p>
+    </li>
+  </ul>
+</section>
 
-- **Agentic post-training** — Agentic RL, verifier-aware learning, credit assignment
-- **Harness & evaluation** — Judges & graders, selective execution, evidence provenance
-- **Agent security** — Prompt injection, tool-use safety, agent for security
+<section id="projects">
+  <h2>Research Projects</h2>
+  <dl>
+    <dt>FrontierRiskWorld <small>Ongoing</small></dt>
+    <dd>I study when an agent can rely on a risk estimate and when it should run a tool to verify the result.</dd>
+    <dt>REPCORE <small>Ongoing</small></dt>
+    <dd>Research on post-training and the safety of language model agents.</dd>
+    <dt>Data-Poisoning Detection <small>2023–2024</small></dt>
+    <dd>With support from Sun Yat-sen University, we developed <a href="{{ site.baseurl }}/publication/2025-04-15-q-detection">Q-Detection</a> and filed a patent (CN119782803A).</dd>
+    <dt>AI-X Acceleration <small>2024–2025</small></dt>
+    <dd>With support from Qboson, we studied <a href="{{ site.baseurl }}/publication/2025-hiq-lip">Lipschitz estimation</a> and <a href="{{ site.baseurl }}/publication/2025-probabilistic-qsvm">support vector machine training</a> on Ising machines and filed an invention patent.</dd>
+  </dl>
+</section>
 
----
-
-## Papers  
-
-| Year | Title & Venue | Role |
-|------|---------------|------|
-| 2025 | **Q-Detection: A Quantum-Classical Hybrid Poisoning Attack Detection Method** <br>*(IJCAI 2025, CORE A\*, CCF A)* [[Proceedings](https://www.ijcai.org/proceedings/2025/593)] | **First Author** |
-| 2025 | **ECCC: Edge Code Cloak Coder for Privacy Code Agent** <br>*(WiNLP @ EMNLP 2025)* [[ACL Anthology](https://aclanthology.org/2025.winlp-main.14/)] | **First Author** |
-| 2026 | **HiQ-Lip: A Hierarchical Quantum-Classical Method for Global Lipschitz Constant Estimation of ReLU Networks** <br>*(AAAI 2026, CORE A\*, CCF A)* [[Proceedings](https://doi.org/10.1609/aaai.v40i26.39312)] | **First Author** |
-| 2025 | **Probabilistic Quantum SVM Training on Ising Machine** <br>*(arXiv)* [[Paper](https://arxiv.org/abs/2503.16363)] | **First Author** |
-
----
-
-## Selected Projects
-
-- **FrontierRiskWorld (Ongoing)** — A verifier-aware research system for studying selective risk scoring, evidence guards, routing, and fallback to real execution.
-- **REPCORE (Ongoing)** — A current research line in the post-training and agent-safety portfolio; details will be published once a citable public artifact is available.
-- **Data-Poisoning Detection for AI (2023 – 2024)** — Supported by the SYSU innovation program. Developed *Q-Detection*; one CN patent filed (CN119782803A) and a CCF-A/CORE A\* paper.
-- **AI-X Acceleration (2024 – 2025)** — Supported by Qboson Inc. Quantum-inspired speedups for Lipschitz estimation and probabilistic QUBO SVMs; one invention patent filed.
-
----
-
-## Experience
-
-- **Sangfor Innovation Research Institute** (Jul 2026 – present) — LLM post-training, agent safety, and trustworthy AI research.
-- **ByteDance** (Sep 2025 – Jun 2026) — AI safety research: agents, evaluation, and adversarial failure modes.
-- **Sun Yat-sen University** (2022 – Jun 2026) — B.Eng. in Cybersecurity; research spanning trustworthy machine learning and efficient, physics-inspired AI.
-
----
-
-## Honors & Awards  
-
-- National Encouragement Scholarship (2022)  
-- SYSU Academic Progress Scholarship (2022)  
-- National College Mathematics Competition – 2nd Prize (2023)  
-- SYSU CTF Beginner Competition – 3rd Prize (2023)  
-- APMCM Asia-Pacific Mathematical Modeling – National 1st Prize (2024)  
-
----
-
-## Research Agent
-
-An evidence-grounded AI interface over my publications and research projects — ask questions, challenge claims, or assess collaboration fit. **[Interrogate the research →](/agent/)**
-
----
-
-## Daily Digest · 每日资讯
-
-分享一个每日资讯网站：**[AI Hot · 每日 AI 资讯](https://aihot.virxact.com/)** —— 聚合多信源的 AI 热点日报，每条资讯附评分与推荐理由。本站已内置镜像，每天自动同步两次：**[Daily News →](/news/)**
+<section id="awards">
+  <h2>Honors &amp; Awards</h2>
+  <ul class="dates">
+    <li><time datetime="2024">2024</time><span>National First Prize, Asia-Pacific Mathematical Contest in Modeling (APMCM)</span></li>
+    <li><time datetime="2023">2023</time><span>Second Prize, National College Mathematics Competition</span></li>
+    <li><time datetime="2023">2023</time><span>Third Prize, SYSU CTF Beginner Competition</span></li>
+    <li><time datetime="2022">2022</time><span>National Encouragement Scholarship</span></li>
+    <li><time datetime="2022">2022</time><span>SYSU Academic Progress Scholarship</span></li>
+  </ul>
+</section>

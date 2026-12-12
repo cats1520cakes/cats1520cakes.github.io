@@ -1,0 +1,81 @@
+---
+layout: compress
+---
+{% include base_path %}
+{% assign author = site.author %}
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+<head>
+  {% include head.html %}
+  {% include head/custom.html %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="home-link" href="{{ base_path }}/">{{ site.name }}</a>
+      <button type="button" class="menu-toggle" aria-controls="sections" aria-expanded="false" aria-label="Navigation menu"><i class="fas fa-bars" aria-hidden="true"></i></button>
+      <nav id="sections" aria-label="Main navigation">
+        {% for item in site.data.navigation.academic %}
+          {% assign current = false %}
+          {% if item.url == page.url %}{% assign current = true %}{% endif %}
+          {% if item.url == '/#publications' and page.url != '/' %}
+            {% if page.collection == 'publications' or page.url == '/publications/' %}{% assign current = true %}{% endif %}
+          {% endif %}
+          <a href="{{ base_path }}{{ item.url }}"{% if current %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
+        <i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <div class="wrap columns">
+    <aside class="profile" aria-label="Author">
+      <img class="portrait" width="164" height="164" src="{{ base_path }}/images/{{ author.avatar }}" alt="{{ site.name }}’s cat avatar">
+      <div>
+        <div class="name">{{ site.name }} <span lang="zh-Hans">赫浩锜</span></div>
+        <div class="position">Researcher</div>
+        <div class="affiliation">{{ author.employer }}</div>
+        <div class="location"><i class="fas fa-location-dot fa-fw" aria-hidden="true"></i>{{ author.location }}</div>
+      </div>
+      <nav class="profiles" aria-label="Contact and academic profiles">
+        <a href="mailto:{{ author.email }}"><i class="fas fa-envelope fa-fw" aria-hidden="true"></i><span class="email">{{ author.email }}</span><span class="email-short">Email</span></a>
+        <a href="{{ author.googlescholar | escape }}"><i class="fas fa-graduation-cap fa-fw" aria-hidden="true"></i>Google Scholar</a>
+        <a href="https://github.com/{{ author.github }}"><i class="fab fa-github fa-fw" aria-hidden="true"></i>GitHub</a>
+        <a href="{{ author.orcid }}"><i class="fab fa-orcid fa-fw" aria-hidden="true"></i>ORCID</a>
+      </nav>
+    </aside>
+    <main id="main" tabindex="-1">
+      {% if page.collection == 'publications' %}
+        <article class="paper-detail">
+          <a class="back" href="{{ base_path }}/publications/">← All publications</a>
+          <h1>{{ page.title | escape }}</h1>
+          {% include paper-meta.html paper=page %}
+          {{ content }}
+          {% if page.figure %}<img class="method" src="{{ base_path }}/images/{{ page.figure }}" alt="{{ page.figure_alt | escape }}">{% endif %}
+          <h2 id="citation">Citation</h2>
+          <p>{{ page.citation }}</p>
+        </article>
+      {% elsif page.url == '/' %}
+        {{ content }}
+      {% else %}
+        <h1>{{ page.title }}</h1>
+        {{ content }}
+      {% endif %}
+    </main>
+  </div>
+
+  <footer class="wrap footer">
+    <span>© {{ site.time | date: '%Y' }} {{ site.name }}</span>
+    <nav aria-label="More from this site">
+      {% assign extras = site.data.navigation.main | where: "footer", true %}
+      {% for item in extras %}<a href="{{ base_path }}{{ item.url }}">{{ item.title }}</a>{% endfor %}
+      <a href="{{ base_path }}/feed.xml">RSS</a>
+      <a href="{{ base_path }}/sitemap/">Sitemap</a>
+    </nav>
+  </footer>
+  {% include analytics.html %}
+</body>
+</html>

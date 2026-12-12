@@ -1,6 +1,13 @@
 ---
 title: "Q-Detection: A Quantum-Classical Hybrid Poisoning Attack Detection Method"
 collection: publications
+authors: "Haoqi He, Xiaokai Lin, Jiancai Chen, Yan Xiao"
+short_venue: "IJCAI 2025"
+figure: q-detection.svg
+figure_alt: "A quantum weight-assigning network scores training examples to select a clean subset."
+summary: "We train a quantum network to weight examples and select a clean training set from potentially poisoned data."
+landing: https://www.ijcai.org/proceedings/2025/593
+code: https://github.com/cats1520cakes/Q-Detection-A-Quantum-Classical-Hybrid-Poisoning-Attack-Detection-Method
 category: conferences
 selected: true
 permalink: /publication/2025-04-15-q-detection

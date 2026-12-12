@@ -1,6 +1,9 @@
 ---
 title: "Quantum Annealing and GNN for Solving TSP with QUBO"
 collection: publications
+authors: "Haoqi He"
+short_venue: "AAIM 2024"
+landing: https://doi.org/10.1007/978-981-97-7801-0_12
 category: conferences
 permalink: /publication/2024-09-01-quantum-tsp
 excerpt: 'A hybrid formulation connecting graph neural networks, QUBO, and quantum annealing for the travelling salesman problem.'

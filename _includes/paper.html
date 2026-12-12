@@ -1,0 +1,11 @@
+<article class="paper{% if include.featured and include.paper.figure %} featured{% endif %}">
+  {% if include.featured and include.paper.figure %}
+    <a class="thumbnail" href="{{ include.paper.url | relative_url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ '/images/' | append: include.paper.figure | relative_url }}" width="300" height="180" alt="">
+    </a>
+  {% endif %}
+  <div>
+    <h3><a href="{{ include.paper.url | relative_url }}">{{ include.paper.title | escape }}</a></h3>
+    {% include paper-meta.html paper=include.paper featured=include.featured %}
+  </div>
+</article>

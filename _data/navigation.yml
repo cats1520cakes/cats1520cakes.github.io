@@ -15,10 +15,29 @@ main:
     url: /cv/
 
   - title: "Research Agent"
+    footer: true
     url: /agent/
 
   - title: "Game"
+    footer: true
     url: /game/
 
   - title: "Daily News"
+    footer: true
     url: /news/
+
+academic:
+  - title: About
+    url: /#about
+  - title: News
+    url: /#news
+  - title: Publications
+    url: /#publications
+  - title: Experience
+    url: /#experience
+  - title: Projects
+    url: /#projects
+  - title: Awards
+    url: /#awards
+  - title: CV
+    url: /cv/

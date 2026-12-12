@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-07-19T10:39:16.179Z",
-  "corpusSha256": "a16007316ec6c3f5949e5e96617202779455f4fbd904056cf918d3a4211294ee",
+  "generatedAt": "2026-12-12T17:32:08.380Z",
+  "corpusSha256": "774427a1399df52f5775ef161fa3fbafa81d7c5b809d8ba359bf07ac8f783a9d",
   "chunkCount": 24,
   "files": [
     {
@@ -11,50 +11,50 @@
     },
     {
       "path": "_pages/cv.md",
-      "sha256": "5516a14df4614cfede06dbb376a0b98674aec993a46b2643d873e8b900ae8584",
+      "sha256": "730e4a27a910bcbd6f0af8a49a1f6cc32892011c1d40cb47bee0a951bcb94411",
       "chunks": 7
     },
     {
       "path": "_publications/2024-09-01-AAIM2024-QCUNET.md",
-      "sha256": "73967824e1a7820af92c147f300497781c2cadf7f0d13b8dd92839aa9fc6ff0c",
+      "sha256": "1a29b64908bb0bb7cfc58c36305886e484a6074f2d0bdab34e702b98ee313597",
       "chunks": 1
     },
     {
       "path": "_publications/2024-09-01-AAIM2024-TSPQUBOGNN.md",
-      "sha256": "cd529c758e2707a4e90ff1c5b51b7e14cd8be5cf37c4d5df6a38ef261e2def7b",
+      "sha256": "4db47c92150757b2ae2a34c3620c8ce369da7df69d8991299a47e116262cf542",
       "chunks": 1
     },
     {
       "path": "_publications/2025-03-20-HiQ-Lip.md",
-      "sha256": "ffd45b69d66fbe5956457535e51cc59f057482992cc3dc96dff967ac23cb485c",
+      "sha256": "4a8c3c119acf8362530eb7f2d0770e329b06b3db34c59a6c8c197d2b5849b10d",
       "chunks": 1
     },
     {
       "path": "_publications/2025-03-20-Probabilistic-QSVM.md",
-      "sha256": "7521320eb43c4bbe14fcbd7211bb5e47519cad1704815b8ef5dedf04f4c150cc",
+      "sha256": "9daa7ed23b4520ca4c777c6e19944dd29b2871ad62dcdd7b8dfab091d658987f",
       "chunks": 1
     },
     {
       "path": "_publications/2025-04-30-IJCAI2025-Q-Detection.md",
-      "sha256": "7d62f5f43c7fe2b6a1f9795452111d2b8530643536f1738982c594317f47be4d",
+      "sha256": "efb66630363ff926b9969ecd6946667b11fddda6e84acdef04eb3abc741ea4f8",
       "chunks": 1
     },
     {
       "path": "_publications/2025-09-16-WiNLP@ENMLP2025-ECCC.md",
-      "sha256": "e640980c5e2c6d001c7ba50e9d0f085e177bb132127c28d25483eb3a9ae2f6e6",
+      "sha256": "8b6d8d361488bf0c0a3fa284001e079f275645f98ad83d0ce6fbd71c3b11ee34",
       "chunks": 1
     }
   ],
   "changed": [
-    "knowledge/sources.json",
     "_pages/cv.md",
-    "_publications/2025-03-20-HiQ-Lip.md"
-  ],
-  "unchanged": [
     "_publications/2024-09-01-AAIM2024-QCUNET.md",
     "_publications/2024-09-01-AAIM2024-TSPQUBOGNN.md",
+    "_publications/2025-03-20-HiQ-Lip.md",
     "_publications/2025-03-20-Probabilistic-QSVM.md",
     "_publications/2025-04-30-IJCAI2025-Q-Detection.md",
     "_publications/2025-09-16-WiNLP@ENMLP2025-ECCC.md"
+  ],
+  "unchanged": [
+    "knowledge/sources.json"
   ]
 }

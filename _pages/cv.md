@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: academic
 title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
@@ -7,13 +7,11 @@ redirect_from:
   - /resume
 ---
 
-Research Focus
-======
+## Research Focus
 
 LLM post-training, agentic reinforcement learning, verifier-aware agent harnesses, agent security, model-native safety, and trustworthy AI.
 
-Experience
-======
+## Experience
 
 **Sangfor Innovation Research Institute** — Research, LLM Post-training & Agent Safety<br>
 *July 2026–present · Shenzhen, China*
@@ -23,14 +21,12 @@ Experience
 
 Research on agent evaluation and adversarial failure modes, including judge/grader design, verifier-aware harnesses, prompt injection, tool-use safety, and untrusted context.
 
-Education
-======
+## Education
 
 **Sun Yat-sen University (SYSU)** — B.Eng. in Cybersecurity<br>
 *2022–June 2026 · Shenzhen, China*
 
-Selected Publications
-======
+## Selected Publications
 
 - **Q-Detection: A Quantum-Classical Hybrid Poisoning Attack Detection Method**<br>
   Haoqi He, Xiaokai Lin, Jiancai Chen, Yan Xiao. *IJCAI 2025*, pp. 5327–5335.<br>
@@ -54,22 +50,19 @@ Selected Publications
 - **Quantum Annealing and GNN for Solving TSP with QUBO**<br>
   Haoqi He. *AAIM 2024*, pp. 134–145.
 
-Selected Research Systems
-======
+## Selected Research Systems
 
 - **FrontierRiskWorld** — ongoing verifier-aware research on selective risk scoring, evidence guards, routing, and real-execution fallback. Public claims remain bounded to released evidence.
 - **REPCORE** — ongoing work in the post-training and agent-safety portfolio; detailed results are withheld pending a citable public artifact.
 - **Q-Detection** — poisoning-sample detection under label manipulation and backdoor settings.
 - **ECCC** — edge-cloud privacy architecture for code agents.
 
-Skills
-======
+## Skills
 
 **Research:** LLM post-training, agent evaluation, adversarial ML, trustworthy AI<br>
 **Engineering:** Python, Go, C, PyTorch, Transformers, evaluation harnesses, Cloudflare Workers, Git, Linux<br>
 **Quantum / Optimization:** QUBO, Qiskit, D-Wave Ocean, coherent Ising machines
 
-Profiles
-======
+## Profiles
 
 [Google Scholar](https://scholar.google.com/citations?user=VIeMvrEAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0007-8646-8593) · [GitHub](https://github.com/cats1520cakes)
