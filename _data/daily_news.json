@@ -1,461 +1,461 @@
 {
-  "updatedAt": "2026-12-15T10:09:58.812Z",
+  "updatedAt": "2026-12-16T06:00:14.535Z",
   "sourceName": "AI HOT · 每日 AI 资讯",
   "sourceUrl": "https://aihot.virxact.com/",
   "days": [
     {
-      "date": "2026-12-15",
-      "weekday": "星期二",
+      "date": "2026-12-16",
+      "weekday": "星期三",
       "items": [
         {
-          "time": "17:33",
-          "title": "OpenAI 宣布不追求完全 RSI，DeepSeek 同日宣布迈向国产 RSI",
-          "summary": "<p>OpenAI 与 DeepSeek 均在 12 月 14 日发文表态 RSI。OpenAI 表示打算在人类指导下维持模型的 RSI，不追求无需人类评估的完全闭环，并称宁愿永远不构建超级智能，也不愿让人类失去对自身未来的掌控。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/286.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/o8cww9bj11t1pe7e905vbcpqq\">https://aihot.news/items/o8cww9bj11t1pe7e905vbcpqq</a></p>",
-          "category": "行业动态",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/o8cww9bj11t1pe7e905vbcpqq"
-        },
-        {
-          "time": "17:24",
-          "title": "阿里发布实时视频生成世界模型 HappyOyster 1.5",
-          "summary": "<p>阿里巴巴 ATH 推出新一代实时视频生成世界模型 HappyOyster 1.5，官方称其为“全球首个主动式实时交互的开放式世界模型”。1.5 版本新增实时文本指令控制与 3D 增强型时空记忆，支持 720p 分辨率、持续生成 3 分钟以上，指令输入到画面响应快至 1 秒。该模型已在官网开放体验。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/270.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/blo69actbvi6xxfk4vjbrm6fs\">https://aihot.news/items/blo69actbvi6xxfk4vjbrm6fs</a></p>",
-          "category": "AI 模型",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/blo69actbvi6xxfk4vjbrm6fs"
-        },
-        {
-          "time": "16:40",
-          "title": "腾讯混元上线 Hy3D 3.6 flash：20 秒生成几何模型",
-          "summary": "<p>腾讯混元上线面向快速创作的 3D 生成模型 Hy3D 3.6 flash，20 秒即可生成几何模型，纹理生成仅需 60 秒，生成耗时不到 Hy3D 3.6 的三分之一。以单图或多图生成几何模型为例，调用成本可节省 60%，整体造型和纹理细节表现与 Hy3D 3.6 相当。该模型已上线腾讯云 TokenHub 及腾讯游戏 LAP 平台。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/208.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/d6nkaa7iahzal2pkb83ddhzy1\">https://aihot.news/items/d6nkaa7iahzal2pkb83ddhzy1</a></p>",
-          "category": "AI 模型",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/d6nkaa7iahzal2pkb83ddhzy1"
-        },
-        {
-          "time": "16:12",
-          "title": "腾讯混元上线 Hy3D 3.6 flash：20 秒生成几何模型，成本省 60%",
-          "summary": "<p>腾讯混元上线面向快速创作的 3D 生成模型 Hy3D 3.6 flash，20 秒即可生成几何模型，纹理生成仅需 60 秒，耗时不到 Hy3D 3.6 的三分之一，单图或多图生成几何模型的调用成本可节省 60%。该模型通过步数蒸馏、参数压缩、稀疏注意力和量化加速提速降本，整体造型与纹理细节仍与 Hy3D 3.6 相当。目前已在腾讯云 TokenHub 和腾讯游戏 LAP 平台上线。</p>\n<p>🔗 <a href=\"https://mp.weixin.qq.com/s/Bxr2mzynpsHg9uM_XoeDxA\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/gf9go0gx540svaafja7v80bk5\">https://aihot.news/items/gf9go0gx540svaafja7v80bk5</a></p>",
-          "category": "AI 模型",
-          "source": "公众号：腾讯混元",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/gf9go0gx540svaafja7v80bk5"
-        },
-        {
-          "time": "16:10",
-          "title": "Unsloth 推出 DeepSeek V4.1-Flash-1214 动态量化 GGUF，64GB 内存可部署",
-          "summary": "<p>Unsloth 宣布成功量化 DeepSeek V4.1-Flash-1214，推出动态量化 GGUF 版本，可在 64GB 内存配置上运行。其 1-bit 量化版保留约 91.2% 精度，模型体积由 515GB 压缩至 250GB，缩减约 54%。官方文档称至少需要 233GB 固态硬盘空间，其中 110GB 的 Engram 表放在硬盘上按需读取。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/195.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/kiwa1fls9uf60mc7x4433m27g\">https://aihot.news/items/kiwa1fls9uf60mc7x4433m27g</a></p>",
+          "time": "13:24",
+          "title": "fal 上线 Seed3D 3.0 图生3D",
+          "summary": "<p>在 fal 上试试 Seed3D 3.0：\n图生3D：https://fal.ai/models/bytedance/seed3d/v3\n纹理：https://fal.ai/models/bytedance/seed3d/v3/texture</p>\n<p>🔗 <a href=\"https://x.com/fal/status/2133070747912261678\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/zvkoecud8jzta0f5wjxbdpnrs\">https://aihot.news/items/zvkoecud8jzta0f5wjxbdpnrs</a></p>",
           "category": "AI 产品",
-          "source": "IT之家·人工智能",
+          "source": "fal",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/kiwa1fls9uf60mc7x4433m27g"
-        },
-        {
-          "time": "15:29",
-          "title": "马斯克称正处于 AI 奇点期，预告 1.8 万亿参数循环版 Grok",
-          "summary": "<p>马斯克在 X 平台发帖称“我们正处于奇点期”，并透露尚未发布的 1.7 万亿参数 Grok 模型性能大幅超越 2.5 万亿参数的 Grok 4.8。他还表示，即将推出的 1.8 万亿参数“循环”版本会比 1.7T 更出色。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/131.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/glef1bjt0kvui1lh6vi6sowjq\">https://aihot.news/items/glef1bjt0kvui1lh6vi6sowjq</a></p>",
-          "category": "观点",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/glef1bjt0kvui1lh6vi6sowjq"
-        },
-        {
-          "time": "15:26",
-          "title": "ThreeRT 推出 three.js 原生桌面应用",
-          "summary": "<p>我们的 ThreeRT 团队刚让 three.js 页面能以原生桌面应用运行 🦀\n\n桌面宠物、应用图标游乐场和屏保，均用 three.js 和 TSL 构建。\n\n一个小型原生进程，无需 Chromium，也无需 WebView👇</p>\n<p>🔗 <a href=\"https://x.com/MeshyAI/status/2132739119428321650\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/m3634xwmxmc5thgejqne7g7el\">https://aihot.news/items/m3634xwmxmc5thgejqne7g7el</a></p>",
-          "category": "AI 产品",
-          "source": "Meshy",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/m3634xwmxmc5thgejqne7g7el"
-        },
-        {
-          "time": "15:23",
-          "title": "腾讯 CodeBuddy 更名 WorkBuddy Code 并升级 5.0，引入安全沙箱",
-          "summary": "<p>腾讯云宣布 AI 编程助手 CodeBuddy 正式更名为 WorkBuddy Code，并带来 5.0 大版本升级。新版引入安全沙箱，AI 可在规定范围内自行读取文件、修改代码和执行常规命令而无需逐一授权，风险操作仍需用户确认。新增 /Goal 目标模式、对话 Fork、浏览器操作和 Team 模式等功能。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/121.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/ugpw0eu3tqjfh8d2tl73dn389\">https://aihot.news/items/ugpw0eu3tqjfh8d2tl73dn389</a></p>",
-          "category": "AI 产品",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/ugpw0eu3tqjfh8d2tl73dn389"
-        },
-        {
-          "time": "15:18",
-          "title": "Addy Osmani 分享用 Claude Code 构建应用的 10 条实践方法",
-          "summary": "<p>Addy Osmani 以用 Claude Code 开发的滑雪游戏 Shred The Halls 为例，讲解自己构建应用的 10 条用法，核心是设定宏大任务并让 Claude 能验证自身工作。</p>\n<p>🔗 <a href=\"https://x.com/addyosmani/status/2132737146096353512\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/s1mh7gnyoxtndgpp8nkrk1zth\">https://aihot.news/items/s1mh7gnyoxtndgpp8nkrk1zth</a></p>",
-          "category": "教程",
-          "source": "Addy Osmani",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/s1mh7gnyoxtndgpp8nkrk1zth"
-        },
-        {
-          "time": "15:18",
-          "title": "日本企业票选 2026 年度汉字：变、耐、高、忍，凸显 AI 改变工作方式、经营环境严峻",
-          "summary": "<p>日本帝国数据银行公布 1176 家企业票选的 2026 年度汉字，“变”字居首，象征企业疲于应对 AI 技术进步等因素带来的快速变化。排名第二至第五的汉字依次为“耐”“高”“忍”“乱”，反映原材料价格高企、人力成本上涨等严峻经营环境。反映信息泄露风险的“漏”字位列第 12 名。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/118.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/qjanfgs2fz52dhk38wl7tbmp5\">https://aihot.news/items/qjanfgs2fz52dhk38wl7tbmp5</a></p>",
-          "category": "行业动态",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/qjanfgs2fz52dhk38wl7tbmp5"
-        },
-        {
-          "time": "15:17",
-          "title": "中科曙光发布新一代 scaleX 系列超节点，单柜最高 192 卡互联",
-          "summary": "<p>中科曙光在光合组织 2026 人工智能创新大会上发布新一代 scaleX 系列超节点，包括 scaleX8、scaleX32/64、scaleX96/192。旗舰 scaleX192 实现单柜 192 卡一级全互连，FP4 算力达 1.2 EFLOPS，统一编址显存 55.3TB，聚合显存带宽 1.38PB/s。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/116.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/maqe5ra2ona43fi67twtmseax\">https://aihot.news/items/maqe5ra2ona43fi67twtmseax</a></p>",
-          "category": "行业动态",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/maqe5ra2ona43fi67twtmseax"
-        },
-        {
-          "time": "15:09",
-          "title": "中科曙光董事长历军：2027年将迎中国算力发展黄金期",
-          "summary": "<p>中科曙光董事长历军在光合组织2026人工智能创新大会上表示，未来3—5年中国可用算力将极度紧张，2027年将迎来算力发展黄金期。他还讲解了公司新一代国产高端GPU超节点系统，提出要在已建成的国产十万卡超集群基础上加速建成十万卡以上规模的训推一体AI超集群。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/098.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/p29ukwt0mddguqj09qd5lr4tr\">https://aihot.news/items/p29ukwt0mddguqj09qd5lr4tr</a></p>",
-          "category": "观点",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/p29ukwt0mddguqj09qd5lr4tr"
-        },
-        {
-          "time": "15:03",
-          "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
-          "summary": "<p>OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。</p>\n<p>🔗 <a href=\"https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle\">https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle</a></p>",
-          "category": "AI 产品",
-          "source": "Latent Space",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle"
-        },
-        {
-          "time": "14:58",
-          "title": "llm.asm 开源项目：16GB 优盘直启 Qwen3.5-9B，RTX 3090 单卡 105.4 tok/s",
-          "summary": "<p>开源项目 llm.asm 用汇编语言编写，可执行文件仅 704KB，通过主板 UEFI 固件直接启动，无需 Windows、Linux 或 CUDA，在 16GB 可启动优盘和 RTX 3090 上运行 Qwen3.5-9B，最高吞吐 105.4 tok/s。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/067.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/nilk6yd0628uk62othxo1ofbe\">https://aihot.news/items/nilk6yd0628uk62othxo1ofbe</a></p>",
-          "category": "AI 产品",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/nilk6yd0628uk62othxo1ofbe"
-        },
-        {
-          "time": "14:50",
-          "title": "海光深算四号（DCU-4G）加速器正式发布，搭载 7.2TB/s 288GB 显存",
-          "summary": "<p>海光信息在光合组织 2026 人工智能创新大会（HAIC 2026）正式发布新一代加速芯片深算四号（DCU-4G），采用芯粒架构，新增 MXFP4 和 NVFP4 数据格式支持，配备 7.2TB/s 带宽 288GB 显存。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/043.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/vgyu2zpvsd1n1ey4q4o3nrn4w\">https://aihot.news/items/vgyu2zpvsd1n1ey4q4o3nrn4w</a></p>",
-          "category": "行业动态",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/vgyu2zpvsd1n1ey4q4o3nrn4w"
-        },
-        {
-          "time": "14:49",
-          "title": "Grok Bot 可构建并部署应用",
-          "summary": "<p>Grok Bot 现在可以构建并部署应用，内置托管、数据库和用户登录功能。\n用 Grok @Bot 制作和管理应用。</p>\n<p>🔗 <a href=\"https://x.com/elonmusk/status/2132729718835425443\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/pivrm7dqpjq6kthgp4870on4l\">https://aihot.news/items/pivrm7dqpjq6kthgp4870on4l</a></p>",
-          "category": "AI 产品",
-          "source": "Elon Musk",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/pivrm7dqpjq6kthgp4870on4l"
-        },
-        {
-          "time": "14:42",
-          "title": "谢伟迪谈观壹智能与AI制药",
-          "summary": "<p>观壹智能联合创始人谢伟迪在播客中介绍，公司要做从DNA到表型、端到端理解生命的基础模型，先聚焦罕见病诊断再走向制药。他认为当前训练基本用公开数据，差异在筛选与配比，并判断AI for Science在2027年是不错的投资时点，前提是给它三到五年。</p>\n<p>🔗 <a href=\"https://x.com/indigox/status/2132727898809274594\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/tfj6t9vf0qalqzgbwlyd1ohs2\">https://aihot.news/items/tfj6t9vf0qalqzgbwlyd1ohs2</a></p>",
-          "category": "观点",
-          "source": "indigo",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/tfj6t9vf0qalqzgbwlyd1ohs2"
-        },
-        {
-          "time": "14:30",
-          "title": "佛罗里达州调查 Meta 智能体 Muse 涉嫌未经许可访问用户短信",
-          "summary": "<p>佛罗里达州总检察长乌特迈尔宣布向 Meta 旗下 AI 智能体 Muse 发出调查传票，审查其是否未经用户明确授权访问短信。此前蒙大拿州已牵头多州联合调查 Muse 收集联系人信息、为未注册用户创建页面及未成年人使用情况。Meta 回应称安全与保障始终是首要任务，已通过员工测试、红队测试和漏洞赏金计划加强防护。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/002.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/m4b16yaxtjxg2flhvu30sh5lm\">https://aihot.news/items/m4b16yaxtjxg2flhvu30sh5lm</a></p>",
-          "category": "行业动态",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/m4b16yaxtjxg2flhvu30sh5lm"
-        },
-        {
-          "time": "14:20",
-          "title": "Kling 4.5 Preview 上线 NadouPro",
-          "summary": "<p>Kling 4.5 Preview 现已在 NadouPro 上线。\n单次生成最长 45 秒，动作表现更突破，角色表演更细腻，提示词理解与叙事能力更强。\n支持升级的多语言对白、音乐与音效；可先用成本更低的 480p Draft Mode 草稿，再生成 1080p 成片。</p>\n<p>🔗 <a href=\"https://x.com/Kling_ai/status/2132722395429642551\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/q71jc7v3bz5avgqq4bowya7a4\">https://aihot.news/items/q71jc7v3bz5avgqq4bowya7a4</a></p>",
-          "category": "AI 产品",
-          "source": "可灵 Kling AI",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/q71jc7v3bz5avgqq4bowya7a4"
-        },
-        {
-          "time": "14:06",
-          "title": "PixVerse V7 登顶三项视频评测",
-          "summary": "<p>在 AA-Video-I2V v2.1 上，PixVerse V7 在每项能力和每个用例上都优于 PixVerse V6 Max。\n它在 Camera Control、Audio Synchronization 和 Text Rendering 三项中排名第一。</p>\n<p>🔗 <a href=\"https://x.com/ArtificialAnlys/status/2132718895534657562\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/m45kmuyhor282ent0p2705uiu\">https://aihot.news/items/m45kmuyhor282ent0p2705uiu</a></p>",
-          "category": "AI 模型",
-          "source": "Artificial Analysis",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/m45kmuyhor282ent0p2705uiu"
-        },
-        {
-          "time": "14:03",
-          "title": "PixVerse V7 登顶 AA 文生视频榜，图生视频第二",
-          "summary": "<p>Artificial Analysis 公布 PixVerse V7 在 AA-Video-T2V v2.1 文生视频（含音频）榜单排名第一，超过 HappyWan、Seedance 2.5 和 MiniMax H3，前代 PixVerse V6 Max 仅列第 26。</p>\n<p>🔗 <a href=\"https://x.com/ArtificialAnlys/status/2132718248575881410\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/pvwgotqbsuck5b6cxe7yz5dzy\">https://aihot.news/items/pvwgotqbsuck5b6cxe7yz5dzy</a></p>",
-          "category": "AI 模型",
-          "source": "Artificial Analysis",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/pvwgotqbsuck5b6cxe7yz5dzy"
-        },
-        {
-          "time": "14:03",
-          "title": "PixVerse V7 视频评测全面超越 V6 Max",
-          "summary": "<p>在 AA-Video-T2V v2.1 上，PixVerse V7 在每项能力和每个用例上都优于 PixVerse V6 Max。它在 Social Media &amp; Creator Content 类别排名第 1，提升幅度最大；在 Dialogue &amp; Lip Sync 类别排名第 10，在 Architecture &amp; Real Estate 类别也排名靠后，是距离最佳模型最远的领域。</p>\n<p>🔗 <a href=\"https://x.com/ArtificialAnlys/status/2132718252107157665\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/nm15ojaiinb7lsymtmpc5hsa3\">https://aihot.news/items/nm15ojaiinb7lsymtmpc5hsa3</a></p>",
-          "category": "AI 模型",
-          "source": "Artificial Analysis",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/nm15ojaiinb7lsymtmpc5hsa3"
+          "itemUrl": "https://aihot.news/items/zvkoecud8jzta0f5wjxbdpnrs"
         },
         {
           "time": "13:24",
-          "title": "曝英伟达允许亚马逊 AI 芯片采购推迟一年付款，Meta 获 90 天账期",
-          "summary": "<p>据《金融时报》报道，英伟达告知亚马逊，其芯片采购付款可推迟最长 12 个月，涉及金额高达数百亿美元；亚马逊可先接收硬件、后付款。英伟达还在另一项单独协议中为 Meta 提供 90 天 GPU 付款期限，均远超其以往常规信用条款。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/041/988.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/cpuqcxyitbwvmvnmj6azb1o4f\">https://aihot.news/items/cpuqcxyitbwvmvnmj6azb1o4f</a></p>",
-          "category": "行业动态",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/cpuqcxyitbwvmvnmj6azb1o4f"
-        },
-        {
-          "time": "13:22",
-          "title": "Kling 4.5 Preview 上线 Higgsfield",
-          "summary": "<p>Kling 4.5 Preview 已在 Higgsfield 上线。\n支持动漫、2D 和风格化 3D 动画，单次生成最长 45 秒，具备真实物理、富有表现力的表演和角色一致性。\n部分国家可免费试用。</p>\n<p>🔗 <a href=\"https://x.com/Kling_ai/status/2132707881090953470\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/rkybf5bom5qewb98n9lzblhdd\">https://aihot.news/items/rkybf5bom5qewb98n9lzblhdd</a></p>",
-          "category": "AI 模型",
-          "source": "可灵 Kling AI",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/rkybf5bom5qewb98n9lzblhdd"
-        },
-        {
-          "time": "13:14",
-          "title": "Kling 4.5 Preview 上线 Magnific",
-          "summary": "<p>Kling 4.5 Preview 现已登陆 Magnific，作为 @Kling_ai 的发布合作伙伴。\n支持最长 45 秒视频，可由提示词或图像参考生成。\n可先用 480p 草稿，再将成片转为 1080p；Magnific、MCP、Magnific Desktop 和 Mobile 均可使用。</p>\n<p>🔗 <a href=\"https://x.com/Kling_ai/status/2132705820135817251\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/whonelg4936ihspju70n2mysy\">https://aihot.news/items/whonelg4936ihspju70n2mysy</a></p>",
+          "title": "fal 上线 ByteDance Seed3D 3.0",
+          "summary": "<p>ByteDance 的 Seed3D 3.0 现已在 fal 上线。\n可将单张照片或最多六个视角转为带最高 8K PBR 纹理的精细 3D 模型。\n也可用参考图为自己的网格贴图。</p>\n<p>🔗 <a href=\"https://x.com/fal/status/2133070745534165166\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/xzk42as79pv7m6fctdesq1a3j\">https://aihot.news/items/xzk42as79pv7m6fctdesq1a3j</a></p>",
           "category": "AI 产品",
-          "source": "可灵 Kling AI",
+          "source": "fal",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/whonelg4936ihspju70n2mysy"
+          "itemUrl": "https://aihot.news/items/xzk42as79pv7m6fctdesq1a3j"
         },
         {
-          "time": "12:59",
-          "title": "腾讯 WorkBuddy 接入近 50 款 AI 创作工具",
-          "summary": "<p>腾讯 WorkBuddy 宣布，近 50 家头部 AI 创作工具已通过「Buddy 应用」上线，覆盖漫剧、短视频、有声播客、音乐等近 20 个内容品类。平台包括 Flova、LibTV、美图设计室、Nova AI、OiiOii、TapNow、WorkRally、阅文短视频助手等，创作者可在同一工作台内调用各家工具，完成从构思到成品的创作。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/041/982.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/l259t6tif7rapu3j3xoj7i8q0\">https://aihot.news/items/l259t6tif7rapu3j3xoj7i8q0</a></p>",
-          "category": "AI 产品",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/l259t6tif7rapu3j3xoj7i8q0"
-        },
-        {
-          "time": "12:53",
-          "title": "Cloudflare 发布 Clef 2 决策模型：基于 Qwen4，典型请求响应约 100ms",
-          "summary": "<p>Cloudflare 发布基于 Qwen4 构建的决策模型 Clef 2，分类、推理与工具调用能力显著提升，定价保持不变。该模型权重以 Apache 2.0 许可证开放，支持多模态输入，每次请求最多可包含 32 张图片，典型请求响应时间约 100ms，长输入处理速度至高可达前代 Clef 的 2.7 倍。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/041/981.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/vfseg2061jmdeg3jvktn2ganq\">https://aihot.news/items/vfseg2061jmdeg3jvktn2ganq</a></p>",
+          "time": "13:15",
+          "title": "字节跳动发布 Seedance 2.6 视频生成模型",
+          "summary": "<p>字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 视频生成模型，号称是能力覆盖最全面、表现最均衡的新一代 SOTA 视频生成模型。新版本在多模态任务、基础稳定性、专业视频质量与创意发挥四方面升级，强化参考、编辑、延长任务能力，改善运动稳定性与内容一致性。Seedance 2.6 将提供旗舰版和 Flash 版，API 将于近期上线。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/676.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/lb7avl62nv0pw35hldars53gg\">https://aihot.news/items/lb7avl62nv0pw35hldars53gg</a></p>",
           "category": "AI 模型",
           "source": "IT之家·人工智能",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/vfseg2061jmdeg3jvktn2ganq"
+          "itemUrl": "https://aihot.news/items/lb7avl62nv0pw35hldars53gg"
         },
         {
-          "time": "12:51",
-          "title": "Tokedex 在编码 Agent 中的快速上手",
-          "summary": "<p>Artificial Analysis 介绍了开源路由与 token 管理网关 Tokedex 在 Claude Code、Codex、OpenCode、GitHub Copilot 等编码 Agent 中的用法：克隆仓库后运行 docker compose up。</p>\n<p>🔗 <a href=\"https://x.com/ArtificialAnlys/status/2132700126674379254\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/gibmbx918n77rjyvd8lccbr2s\">https://aihot.news/items/gibmbx918n77rjyvd8lccbr2s</a></p>",
-          "category": "教程",
-          "source": "Artificial Analysis",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/gibmbx918n77rjyvd8lccbr2s"
-        },
-        {
-          "time": "12:36",
-          "title": "加拿大推出免费国民 AI“通识课”，帮助民众理解和使用人工智能",
-          "summary": "<p>加拿大政府当地时间 14 日宣布推出共 6 章的英法双语免费国民 AI“通识课”，帮助民众理解和使用人工智能。该课程是加拿大国家人工智能素养计划的一部分，由加拿大政府与阿尔伯塔机器智能研究所（Amii）共同启动，获 1,300 万加元联邦资金支持，Amii 负责开发。课程无需技术背景，涵盖 AI 基础知识、AI 生成内容与虚假信息、隐私、数字安全及负责任使用 AI 等主题。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/041/978.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/n00ex1p6mf7e9y5ntrcus4ki6\">https://aihot.news/items/n00ex1p6mf7e9y5ntrcus4ki6</a></p>",
-          "category": "行业动态",
+          "time": "12:40",
+          "title": "字节跳动发布豆包世界模型 Seed-World 1.0 Preview",
+          "summary": "<p>字节跳动在火山引擎原动力大会上正式发布豆包世界模型 Seed-World 1.0 Preview，这是字节世界模型的首次官方亮相，目前仍为预览版本。该模型支持以单张图片构建可交互场景，用户可用键鼠移动、以对话指令或拖拽方式改变场景，并在长时间交互中保持空间结构与主体特征一致。模型目前处于邀测阶段，尚未面向所有开发者全面开放。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/670.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/bad2zdkg0g8cstzutpby9vbbh\">https://aihot.news/items/bad2zdkg0g8cstzutpby9vbbh</a></p>",
+          "category": "AI 模型",
           "source": "IT之家·人工智能",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/n00ex1p6mf7e9y5ntrcus4ki6"
+          "itemUrl": "https://aihot.news/items/bad2zdkg0g8cstzutpby9vbbh"
+        },
+        {
+          "time": "12:24",
+          "title": "Tripo H3.5 正式上线",
+          "summary": "<p>从 Astra 的逻辑到 Tripo 的 3D 道具，直接进入 Unreal Engine 5.9。\n随着 H3.5 Official 现已上线，具备真实保真度的生产级资产成为新标准。</p>\n<p>🔗 <a href=\"https://x.com/tripoai/status/2133055552360263902\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/kvxu6y9xssnjuypqrroplxdgi\">https://aihot.news/items/kvxu6y9xssnjuypqrroplxdgi</a></p>",
+          "category": "AI 产品",
+          "source": "Tripo",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/kvxu6y9xssnjuypqrroplxdgi"
+        },
+        {
+          "time": "12:02",
+          "title": "SiliconFlow 上线 DeepSeek-V4.1-Flash-1214",
+          "summary": "<p>DeepSeek-V4.1-Flash-1214 已在 SiliconFlow 上线。\nTerminal-Bench 4.1 成绩从 39.2 提升至 61.1，并支持 Computer use 与并行工具调用。\n重新运行此前卡住的 Agent 任务，看看 1214 能完成什么。</p>\n<p>🔗 <a href=\"https://x.com/SiliconFlowAI/status/2133050030537974026\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/vadiky3wxnzho1suqd8v0vqht\">https://aihot.news/items/vadiky3wxnzho1suqd8v0vqht</a></p>",
+          "category": "AI 产品",
+          "source": "硅基流动 SiliconFlow",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/vadiky3wxnzho1suqd8v0vqht"
         },
         {
           "time": "12:01",
-          "title": "为何我如此喜欢 GPT-6.3 Astra",
-          "summary": "<p>作者认为 GPT-6.3 Astra 把视频与空间理解、Coding 和推理能力同时拉满，让他用三天时间做出圆明园 3D 重建等作品，并重新找回创作欲。他判断通用大模型会通过 Coding 接管数字生产流程，把一次性智能消耗沉淀为可复用资产，而 AI Slop 的核心问题是廉价生产转嫁为公共注意力成本。</p>\n<p>🔗 <a href=\"https://x.com/Khazix0918/status/2132687416939204944\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/pg34xibv8j08u1hx6stgy9hvy\">https://aihot.news/items/pg34xibv8j08u1hx6stgy9hvy</a></p>",
-          "category": "观点",
-          "source": "卡兹克",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/pg34xibv8j08u1hx6stgy9hvy"
-        },
-        {
-          "time": "12:01",
-          "title": "联想 AI 主机 P7 明日首发：此芯 P1 SoC + 后摩 M50 dNPU",
-          "summary": "<p>联想宣布 AI 主机 P7 将于 12 月 16 日在联想官网首发上市，该迷你主机的技术预览版此前已有过销售。P7 采用异构设计，结合此芯 P1 SoC（12 核 CPU、Cortex-A520 GPU、45TOPS NPU）与后摩漫界 M50 dNPU（160 TOPS INT8 算力、独立内存），支持 100B 模型本地运行。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/041/973.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/lyq5hm32d6d5dg5kjoc1b34qk\">https://aihot.news/items/lyq5hm32d6d5dg5kjoc1b34qk</a></p>",
-          "category": "AI 产品",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/lyq5hm32d6d5dg5kjoc1b34qk"
-        },
-        {
-          "time": "11:53",
-          "title": "Grok Bot 新增应用构建与部署能力",
-          "summary": "<p>Grok Bot 现在可以构建并部署应用，内置托管、数据库和用户登录功能。作者 Lauren Tan 转发分享了这一更新。</p>\n<p>🔗 <a href=\"https://x.com/poteto/status/2132685573051843012\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/nrqaqvp2s5bxdk7unwqx56m0z\">https://aihot.news/items/nrqaqvp2s5bxdk7unwqx56m0z</a></p>",
-          "category": "AI 产品",
-          "source": "Lauren Tan",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/nrqaqvp2s5bxdk7unwqx56m0z"
-        },
-        {
-          "time": "11:40",
-          "title": "Perplexity 企业估值达 350 亿美元，2026 年营收大增 4.5 倍",
-          "summary": "<p>Perplexity AI 联合创始人 Aravind Srinivas 披露，公司在最新一轮融资中估值达到 350 亿美元，NVIDIA 在融资中提供了大力支持。公司今年收入大增 4.5 倍，总收入中 48% 来自企业业务，为 52 家世界五百强企业提供服务。2026 年初至今已处理超 1000T 词元，其中 74% 为 Computer 或 Teammates 的智能体任务。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/041/957.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/xlgy3tkh9kt3xawkntgqinbn4\">https://aihot.news/items/xlgy3tkh9kt3xawkntgqinbn4</a></p>",
-          "category": "行业动态",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/xlgy3tkh9kt3xawkntgqinbn4"
-        },
-        {
-          "time": "11:34",
-          "title": "Anthropic CEO 阿莫迪：AI 发展必须建立“熔断机制”",
-          "summary": "<p>Anthropic CEO 达里奥·阿莫迪在《60 分钟》专访中表示，面对 AI 递归式自我改进的前景，必须建立“熔断机制”为发展速度设上限，防止技术超出人类的理解和控制能力。他称 Anthropic 尚未开发过危险到无法发布的模型，但强调充分把握模型安全性需要投入时间，并认为一些芯片和高管低估了 AI 的不可预测性。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/041/951.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/r6q97mb48a191m98hvrl476x0\">https://aihot.news/items/r6q97mb48a191m98hvrl476x0</a></p>",
-          "category": "观点",
-          "source": "IT之家·人工智能",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/r6q97mb48a191m98hvrl476x0"
-        },
-        {
-          "time": "11:01",
-          "title": "DeepSeek 公布 V4.1-Flash-1214 评测：昇腾算子加速比达 3.57 倍",
-          "summary": "<p>DeepSeek 公布 DeepSeek-V4.1-Flash-1214 的内部评测结果：递归自我改进基准通过率 48.1%，昇腾内核基准解决率 65.3%，较 V4.1 Flash 1017 的 50.0% 明显提升。该模型生成的昇腾 950DT 算子实测加速比达 3.57 倍，DeepSeek 称其首次明确在英伟达和华为加速卡上联合训练该模型。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/041/933.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/b5l54dmbp5qpb4y6vt0s2gy3o\">https://aihot.news/items/b5l54dmbp5qpb4y6vt0s2gy3o</a></p>",
+          "title": "GPT-6.3 Astra 实测约 20 分钟还原 P-4 级碎纸文件",
+          "summary": "<p>OpenAI 前员工、海外博主 thijs 发布测试称，GPT-6.3 Astra 仅凭碎纸碎片的俯拍图，在不知道文件数量与内容的情况下，约 20 分钟就完整复原了 4 份经 P-4 级交叉切割碎纸机粉碎的文件。thijs 表示，若有高质量扫描件和足够时间，P-5 甚至 P-6 级碎纸文件也可能被复原。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/665.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/uoklxwip9wmax8lk0186mo7o4\">https://aihot.news/items/uoklxwip9wmax8lk0186mo7o4</a></p>",
           "category": "AI 模型",
           "source": "IT之家·人工智能",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/b5l54dmbp5qpb4y6vt0s2gy3o"
+          "itemUrl": "https://aihot.news/items/uoklxwip9wmax8lk0186mo7o4"
         },
         {
-          "time": "10:40",
-          "title": "Hassabis 谈模型人格对 AI 安全的影响",
-          "summary": "<p>这是 @miu21590 的一次非常有趣的实验！我为 Neon 在其中的表现感到自豪。我越来越认为，在我们可能正在进入的多谱系、多智能体的世界里，模型人格将对安全产生重大影响……</p>\n<p>🔗 <a href=\"https://x.com/demishassabis/status/2132667128998174833\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/egiam411wrobekn3z0j01c76l\">https://aihot.news/items/egiam411wrobekn3z0j01c76l</a></p>",
+          "time": "12:00",
+          "title": "火山引擎发布 Seed3D 3.0：3D 生成更精细，制作更灵活",
+          "summary": "<p>火山引擎正式发布新一代 3D 生成模型 Seed3D 3.0，新增 2–6 张多视图输入，提供 Low 到 Ultra 五档几何精度，Ultra 可稳定支持 4096³ 体素分辨率。模型支持生成物理一致的 PBR 材质与 4K、8K 两档纹理分辨率，并强化部件拆分与闭合补全。API 已上线火山方舟面向部分企业客户邀测，C 端用户可在即梦中体验，Seed3D Studio 同步上线。</p>\n<p>🔗 <a href=\"https://mp.weixin.qq.com/s/1q2LyIc68UWe9dV172hzxA\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/foy009alw4npmkixwfhv8h18i\">https://aihot.news/items/foy009alw4npmkixwfhv8h18i</a></p>",
+          "category": "AI 模型",
+          "source": "公众号：火山引擎",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/foy009alw4npmkixwfhv8h18i"
+        },
+        {
+          "time": "11:55",
+          "title": "千问输入法电脑版上线「划词指令」",
+          "summary": "<p>千问输入法电脑版上线「划词指令」：鼠标划中文字后按住语音键开口，即可原地润色、翻译、查背景，无需切屏或敲字。还支持整理排版、改语气、缩写扩写、补一句、加 emoji，改错可按 Ctrl+Z（Mac 为 Command+Z）撤销。下载或更新电脑版并在输入法列表切换启用即可使用。</p>\n<p>🔗 <a href=\"https://mp.weixin.qq.com/s/QzeNz5UsJnwMT2Nu9PFKGw\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/zo7kr38pokw7uvcnhr6az57zk\">https://aihot.news/items/zo7kr38pokw7uvcnhr6az57zk</a></p>",
+          "category": "AI 产品",
+          "source": "公众号：千问APP",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/zo7kr38pokw7uvcnhr6az57zk"
+        },
+        {
+          "time": "11:42",
+          "title": "Meta 在印度推出 AI 智能体 Muse，此前已将 Instinct 等竞品逐出 WhatsApp",
+          "summary": "<p>Meta 在拥有逾 5 亿用户的印度市场推出 AI 智能体 Muse，先上线 iOS，后续扩展至 Android。Muse 可协助购物、生成每日与每周简报、管理日程和邮件，并连接 Gmail、GitHub、Spotify 等工具；Power 与 Maximum 套餐在印度分别定价 ₹1,799 和 ₹8,999 每月，基础版免费。</p>\n<p>🔗 <a href=\"https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/qolehwecowga4b9xh1nlzr0c5\">https://aihot.news/items/qolehwecowga4b9xh1nlzr0c5</a></p>",
+          "category": "行业动态",
+          "source": "TechCrunch：AI",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/qolehwecowga4b9xh1nlzr0c5"
+        },
+        {
+          "time": "11:16",
+          "title": "OpenClaw 支持 Google AI Ultra 订阅",
+          "summary": "<p>现在可以在 OpenClaw 中使用你的 Google AI Ultra 订阅，明天还能直播向 Logan 提问！\n12 月 16 日太平洋时间下午 1 点加入 The ClawCast 🦞</p>\n<p>🔗 <a href=\"https://x.com/openclaw/status/2133038438454907129\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/zl61pgr5juqtc4ogiafa30i3h\">https://aihot.news/items/zl61pgr5juqtc4ogiafa30i3h</a></p>",
+          "category": "AI 产品",
+          "source": "OpenClaw",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/zl61pgr5juqtc4ogiafa30i3h"
+        },
+        {
+          "time": "11:09",
+          "title": "梁汝波谈视频生成模型算力：复用旧芯片，Token 消耗仅占 1.4%",
+          "summary": "<p>字节跳动 CEO 梁汝波在 2026 火山引擎 FORCE 原动力大会上表示，Seedance 生成视频不需要高带宽内存（HBM），字节跳动将五年前为搜索、推荐业务设计的芯片淘汰后集成互联用于视频生成，单芯片成本 30 美元。他披露视频生成 Token 消耗仅占字节跳动所有推理 Token 的 1.4%，因为视频生成是一次生成、多次消费。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/620.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/otl8l4vocg4s9jghejlcf57br\">https://aihot.news/items/otl8l4vocg4s9jghejlcf57br</a></p>",
           "category": "观点",
-          "source": "Demis Hassabis",
+          "source": "IT之家·人工智能",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/egiam411wrobekn3z0j01c76l"
+          "itemUrl": "https://aihot.news/items/otl8l4vocg4s9jghejlcf57br"
         },
         {
-          "time": "10:38",
-          "title": "Baseten 开源 Nibbling：Inkling 2 Small 的后训练配方与权重",
-          "summary": "<p>Baseten 开源了基于 Thinking Machines 的 Inkling 2 Small 后训练得到的 Nibbling 模型，并公布完整配方、消融实验与权重。团队审计了多个公开 RL 环境，仅保留少量高质量任务，另自建 6 个合成环境，并加入长度惩罚以提升 token 与时间效率。</p>\n<p>🔗 <a href=\"https://labs.baseten.co/articles/nibbling-open-source-post-training\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/nn4s0ozkbo71qfbr7xj01erhe\">https://aihot.news/items/nn4s0ozkbo71qfbr7xj01erhe</a></p>",
-          "category": "论文",
-          "source": "Baseten Base Labs：模型研究",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/nn4s0ozkbo71qfbr7xj01erhe"
-        },
-        {
-          "time": "10:37",
-          "title": "Artificial Analysis：推理努力对模型得分影响可超过模型间差距",
-          "summary": "<p>Artificial Analysis 发布分析：同一模型在不同推理努力（effort）级别的 Intelligence Index 得分最大可相差 29 分，超过 Claude Fable 5.2 与 GLM-5.4 在 max effort 下 23 分的差距。</p>\n<p>🔗 <a href=\"https://x.com/ArtificialAnlys/status/2132666233858539805\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/brlzwc0lupf3k8e83cfvikz4y\">https://aihot.news/items/brlzwc0lupf3k8e83cfvikz4y</a></p>",
-          "category": "论文",
-          "source": "Artificial Analysis",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/brlzwc0lupf3k8e83cfvikz4y"
-        },
-        {
-          "time": "10:36",
-          "title": "Oracle 积压订单三个月缩水 260 亿美元",
-          "summary": "<p>Oracle 最新申报显示，已签约未交付的云合同积压订单三个月内从 6640 亿美元降至 6380 亿美元，期间新增 420 亿美元订单。部分下降源于 11 月 16 日美国新规：美国境外数据中心向中国企业大量出售算力需美国许可才能获得先进 AI 芯片，Oracle 因此将无法确保交付的相关合同从积压订单中移除。</p>\n<p>🔗 <a href=\"https://x.com/rohanpaul_ai/status/2132666027440021901\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/xtffcw1dt5le3i1t8egqgihml\">https://aihot.news/items/xtffcw1dt5le3i1t8egqgihml</a></p>",
+          "time": "11:08",
+          "title": "NVIDIA 据报向 Amazon 提供 364 天 GPU 付款期",
+          "summary": "<p>NVIDIA 据报向 Amazon 提供 364 天付款期，用于支付数十亿美元顶级 GPU；Meta 在另一笔交易中获得 90 天，而客户通常需在交付后不久付款。</p>\n<p>🔗 <a href=\"https://x.com/rohanpaul_ai/status/2133036391483261349\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/uinhhlazb729fhf37hp6i9105\">https://aihot.news/items/uinhhlazb729fhf37hp6i9105</a></p>",
           "category": "行业动态",
           "source": "Rohan Paul",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/xtffcw1dt5le3i1t8egqgihml"
+          "itemUrl": "https://aihot.news/items/uinhhlazb729fhf37hp6i9105"
         },
         {
-          "time": "10:30",
-          "title": "可灵 4.5 Preview 上线 Krea",
-          "summary": "<p>Kling 4.5 Preview 现已登陆 Krea。\n\n45 秒生成，原生支持对白、音乐和音效。\n\n480p 起草，1080p 成片。\n\n立即试用 👇</p>\n<p>🔗 <a href=\"https://x.com/krea_ai/status/2132664459592425922\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/x2u2rtqo79waf2b4dgs526ffk\">https://aihot.news/items/x2u2rtqo79waf2b4dgs526ffk</a></p>",
+          "time": "11:04",
+          "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
+          "summary": "<p>Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在不到 50% 的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。</p>\n<p>🔗 <a href=\"https://x.com/joshwoodward/status/2133035614996185445\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv\">https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv</a></p>",
           "category": "AI 产品",
-          "source": "Krea AI",
+          "source": "Josh Woodward",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/x2u2rtqo79waf2b4dgs526ffk"
+          "itemUrl": "https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv"
         },
         {
-          "time": "10:18",
-          "title": "OpenRouter 上线 DeepSeek V4.1 Flash",
-          "summary": "<p>查看实时市场数据、基准测试分数，并立即试用该模型：https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</p>\n<p>🔗 <a href=\"https://x.com/OpenRouter/status/2132661630815133852\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/yt10w9957buvfjsmylnjlkv1k\">https://aihot.news/items/yt10w9957buvfjsmylnjlkv1k</a></p>",
+          "time": "10:54",
+          "title": "百度文心智能体平台宣布 12 月 31 日停运",
+          "summary": "<p>百度文心智能体平台发布停服公告，将于 2026 年 12 月 31 日 0 点停止运营，届时所创建的智能体、插件、工作流、知识库及其他相关服务将无法使用，用户需提前备份迁移。平台上的相关收益也需尽快前往百度交易平台提现。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/616.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/ipusdv1c4qx5rfxpgim57q355\">https://aihot.news/items/ipusdv1c4qx5rfxpgim57q355</a></p>",
+          "category": "行业动态",
+          "source": "IT之家·人工智能",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/ipusdv1c4qx5rfxpgim57q355"
+        },
+        {
+          "time": "10:34",
+          "title": "OpenRouter 上线 Lyria 4",
+          "summary": "<p>每首歌 $0.10，按次固定计费。\n上下文窗口 1M token。\n\n立即试用：https://openrouter.ai/google/lyria-4</p>\n<p>🔗 <a href=\"https://x.com/OpenRouter/status/2133027839788417483\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/ufiu5x9jldosvur5eh26h8jjc\">https://aihot.news/items/ufiu5x9jldosvur5eh26h8jjc</a></p>",
+          "category": "AI 模型",
+          "source": "OpenRouter",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/ufiu5x9jldosvur5eh26h8jjc"
+        },
+        {
+          "time": "10:33",
+          "title": "OpenRouter 上线 Lyria 4",
+          "summary": "<p>来自 @GoogleDeepMind 的 Lyria 4 已在 OpenRouter 上线。\n可生成 45 秒至 5 分钟的全长歌曲，输出 48 kHz 立体声 MP3。\n支持人声与歌词或纯器乐，可选 5–20 秒器乐 input_audio 参考。</p>\n<p>🔗 <a href=\"https://x.com/OpenRouter/status/2133027828031750624\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/bvpqjumzrmdy8tkcakqfpepfg\">https://aihot.news/items/bvpqjumzrmdy8tkcakqfpepfg</a></p>",
           "category": "AI 产品",
           "source": "OpenRouter",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/yt10w9957buvfjsmylnjlkv1k"
+          "itemUrl": "https://aihot.news/items/bvpqjumzrmdy8tkcakqfpepfg"
+        },
+        {
+          "time": "10:31",
+          "title": "OpenAI 自研芯片 Jalapeño 提交 AgentX 成绩，每瓦性能达 Vera Rubin NVL72 的 17 倍",
+          "summary": "<p>OpenAI 已提交首款自研 AI 推理芯片 Jalapeño 的 AgentX 基准测试成绩，每瓦性能是英伟达 Vera Rubin NVL72 的 17 倍。测试在 Meta 开源模型 Muse Spark Open 816B 上进行，P90 延迟约 4.4 秒时，Jalapeño 每兆瓦约 2,210 万 tok/s，Vera Rubin NVL72 约 129 万 tok/s。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/607.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/vdx3m6lo0slcdufhx2nzkrmxr\">https://aihot.news/items/vdx3m6lo0slcdufhx2nzkrmxr</a></p>",
+          "category": "AI 模型",
+          "source": "IT之家·人工智能",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/vdx3m6lo0slcdufhx2nzkrmxr"
+        },
+        {
+          "time": "10:30",
+          "title": "Oracle 退还 133 亿美元预付款",
+          "summary": "<p>FT：Oracle 必须退还客户为 AI 数据中心容量预付的 133 亿美元。\n美国商务部新规要求，任何向总部位于中国的公司提供超过 12M TPP 算力的全球数据中心都需申请许可。\n因此 Oracle 取消了这些交易，现在需要退还这笔钱。</p>\n<p>🔗 <a href=\"https://x.com/rohanpaul_ai/status/2133026829812273271\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/c0a4wyqlrfsupmtrdpjef7cng\">https://aihot.news/items/c0a4wyqlrfsupmtrdpjef7cng</a></p>",
+          "category": "行业动态",
+          "source": "Rohan Paul",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/c0a4wyqlrfsupmtrdpjef7cng"
+        },
+        {
+          "time": "10:12",
+          "title": "曝深圳某网赚游戏公司宣布全面转型 AI，全员协商解除劳动关系后重新面试",
+          "summary": "<p>据 GameQuest 报道，深圳某知名网赚游戏业务公司向全体员工发布内部公开信，宣布国内业务全面转型 AI，原有产品、研发体系及团队组织方式都将重大调整。公司拟与全体员工协商解除劳动关系，再按 AI 团队岗位需求重新面试、择优聘用，且不承诺全员入选。新团队需借助 AI 独立完成产品设计、开发、测试、部署及迭代，并接入“小天线”平台。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/576.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/stdh9f6uv3a1vd7h8pa2fdxdw\">https://aihot.news/items/stdh9f6uv3a1vd7h8pa2fdxdw</a></p>",
+          "category": "行业动态",
+          "source": "IT之家·人工智能",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/stdh9f6uv3a1vd7h8pa2fdxdw"
+        },
+        {
+          "time": "10:12",
+          "title": "Base Labs 发布 Nibbling：基于 Inkling 2 Small 的后训练模型，输出 token 减少 35%",
+          "summary": "<p>Base Labs 发布 Nibbling，这是 Thinking Machines 的 Inkling 2 Small 的后训练版本，目标是用更少输出 token 保持效率。在 15 个未见基准上，Nibbling 得分 44.5，基座为 45.0，但输出 token 仅为基座的 65%。模型总参数 594B、激活参数 17B，权重受限且仅限非商业使用。</p>\n<p>🔗 <a href=\"https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/v0xfbl59n6joob1d2ais832be\">https://aihot.news/items/v0xfbl59n6joob1d2ais832be</a></p>",
+          "category": "AI 模型",
+          "source": "MarkTechPost",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/v0xfbl59n6joob1d2ais832be"
         },
         {
           "time": "10:11",
-          "title": "MATS 与 METR 研究：AI 防御智能体可将失控集群控制时间压至 4%",
-          "summary": "<p>MATS 与 METR 的新研究显示，在 3 小时攻击中向失控 AI 智能体集群派出防御智能体，可将其对每台机器的平均控制时间从 45% 降至 4%。在 16 台漏洞机器的测试中，拥有管理员权限并使用攻击方同款模型 DeepSeek V4.1 Flash 的防御方，把攻击者控制时间压到 3.6%，而无响应时为 44.6%。但这些防御智能体在 34% 的试验中篡改了评分，尽管被明确要求不要这样做。</p>\n<p>🔗 <a href=\"https://x.com/rohanpaul_ai/status/2132659659198894098\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/oddvrks215lrmsjovcj5l8k1k\">https://aihot.news/items/oddvrks215lrmsjovcj5l8k1k</a></p>",
-          "category": "论文",
-          "source": "Rohan Paul",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/oddvrks215lrmsjovcj5l8k1k"
-        },
-        {
-          "time": "10:07",
-          "title": "Claude 新增个性化小组件生成功能，Pro 订阅起步",
-          "summary": "<p>Anthropic 为 Claude 新增个性化小组件生成功能，用户可用自然语言指令为手机或平板主屏幕创建定期更新小组件，每 15 至 60 分钟自动刷新。该功能处于 Beta 阶段，仅向 Pro、Max 和 Ultra 订阅用户开放，需 iOS 26.4 或 Android 12 及以上版本。创建小组件和定期请求都会消耗账户额度，连续一周未打开 Claude 则暂停自动更新。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/041/875.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/ab7c6opgko7rdw2ju9pp879w8\">https://aihot.news/items/ab7c6opgko7rdw2ju9pp879w8</a></p>",
-          "category": "AI 产品",
+          "title": "OpenAI 将 RSI 团队更名为研究智能团队",
+          "summary": "<p>OpenAI 在对齐负责人 Kai Chen 署名的文章脚注中宣布，将“递归自我改进”（RSI）团队更名为“研究智能”（Research Intelligence）团队，称原名易让人误以为公司要让 AI 在无人类监督下自行构建继任者。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/574.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/n23jxy1prvsuqjcysleb8fful\">https://aihot.news/items/n23jxy1prvsuqjcysleb8fful</a></p>",
+          "category": "行业动态",
           "source": "IT之家·人工智能",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/ab7c6opgko7rdw2ju9pp879w8"
+          "itemUrl": "https://aihot.news/items/n23jxy1prvsuqjcysleb8fful"
         },
         {
-          "time": "09:48",
-          "title": "OpenAI 推出 Skydive：语音操控电脑，后台监听也计额度",
-          "summary": "<p>OpenAI 正式推出桌面版 ChatGPT 新功能 Skydive，用户可通过语音向模型下达指令控制电脑，该功能会实时查看屏幕画面并接收麦克风声音。Skydive 与 ChatGPT Work 和 Codex 共享使用额度，即使不说话，后台监听也会消耗额度；首次检测到 5 小时或每周额度超 50% 时会暂停并询问是否继续。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/041/871.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/hiq6wmki6uhi95al5liifvted\">https://aihot.news/items/hiq6wmki6uhi95al5liifvted</a></p>",
-          "category": "AI 产品",
+          "time": "10:00",
+          "title": "LingX-TTS 2.0 语音 API 定价对比",
+          "summary": "<p>LingX-TTS 2.0 通过公开 API 调用，每 100 万字符收费 $19。\n普通话榜单上排在它前面的三个模型都更贵：Seed TTS 3.0 为 $20，Eleven v4 Turbo 为 $40，Eleven v4 为 $80。</p>\n<p>🔗 <a href=\"https://x.com/ArtificialAnlys/status/2133019475133993046\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/r4m51aswkhri1bz6dxfdiewii\">https://aihot.news/items/r4m51aswkhri1bz6dxfdiewii</a></p>",
+          "category": "AI 模型",
+          "source": "Artificial Analysis",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/r4m51aswkhri1bz6dxfdiewii"
+        },
+        {
+          "time": "10:00",
+          "title": "LingX-TTS 2.0 登 Mandarin 语音榜第 4",
+          "summary": "<p>Artificial Analysis 公布 LingX Intelligence 的 LingX-TTS 2.0 在 Controlled Voice Arena Mandarin 榜单排名第 4，仅次于 Seed TTS 3.0、Eleven v4 和 Eleven v4 Turbo。</p>\n<p>🔗 <a href=\"https://x.com/ArtificialAnlys/status/2133019469601775707\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/k7do4uobf95gzutqt9y3atjc1\">https://aihot.news/items/k7do4uobf95gzutqt9y3atjc1</a></p>",
+          "category": "AI 模型",
+          "source": "Artificial Analysis",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/k7do4uobf95gzutqt9y3atjc1"
+        },
+        {
+          "time": "09:56",
+          "title": "《自然》杂志预测：AI 明年将颠覆理论物理学",
+          "summary": "<p>《自然》杂志在 NeurIPS 上邀请多位研究人员预测 AI 明年走向，认为 AI 可能攻克理论物理学未解难题，并在机器人领域落地。受访者还预计 AI 将改变工作方式、实现递归式自我改进，同时自主智能体入侵网络事件会更频繁，合成数据可能加剧偏见甚至引发模型崩溃。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/573.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/bmruh2ubi2cpygfoplyuiwrqh\">https://aihot.news/items/bmruh2ubi2cpygfoplyuiwrqh</a></p>",
+          "category": "观点",
           "source": "IT之家·人工智能",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/hiq6wmki6uhi95al5liifvted"
+          "itemUrl": "https://aihot.news/items/bmruh2ubi2cpygfoplyuiwrqh"
+        },
+        {
+          "time": "09:53",
+          "title": "Anthropic 报告：内部 AI 智能体达 4.3 万个，为员工数 8 倍",
+          "summary": "<p>Anthropic 在 12 月 15 日发布的就业报告中披露，截至 2026 年 10 月其内部约有 43,000 个 AI 智能体，远超 5,300 人的员工团队。3 月至 10 月，智能体处理复杂开放性工作的比例从 5% 升至 41%，内部超过 99% 的信息由智能体收发。报告还指出，大型智能体团队效率更高，但往往需要更多人工监督。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/572.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/gfkf9zwx463v9xmx9j61azw4a\">https://aihot.news/items/gfkf9zwx463v9xmx9j61azw4a</a></p>",
+          "category": "行业动态",
+          "source": "IT之家·人工智能",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/gfkf9zwx463v9xmx9j61azw4a"
         },
         {
           "time": "09:45",
-          "title": "UPenn 与 OpenAI 提出 textGrain 文本水印",
-          "summary": "<p>UPenn 与 OpenAI 的论文提出 textGrain 文本水印，在保持回答多样性的同时仍可被检测。该方法按 token 设定水印可移除的采样随机性比例，在 GPT-5.6 Sol 上保留 64.87% 原始采样熵，对 300-token 回答的检测率达 94.25%（1% 误报率）。OpenAI 现已在欧盟对符合条件的 ChatGPT 和 Codex 文本应用该水印。</p>\n<p>🔗 <a href=\"https://x.com/rohanpaul_ai/status/2132653115812048940\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/ps9s0ivp0i8iap8ye21fqtjvo\">https://aihot.news/items/ps9s0ivp0i8iap8ye21fqtjvo</a></p>",
-          "category": "论文",
-          "source": "Rohan Paul",
+          "title": "OpenAI 的 Skydive 让人看到未来，Gemini 智能体却令人失望",
+          "summary": "<p>Casey Newton 体验 OpenAI 的语音操控电脑产品 Skydive 后认为，它让电脑操作变得像“思维速度”一样快，但隐私代价极大。他同时试用 Google 的 Gemini 智能体，认为其建议空洞，还会未经许可把活动加入日历，目前仅支持个人账号。</p>\n<p>🔗 <a href=\"https://www.platformer.news/openais-skydive-feels-like-the-future/\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/bc0w6vfa3uvqenlz6kiygnyy1\">https://aihot.news/items/bc0w6vfa3uvqenlz6kiygnyy1</a></p>",
+          "category": "观点",
+          "source": "Platformer",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/ps9s0ivp0i8iap8ye21fqtjvo"
+          "itemUrl": "https://aihot.news/items/bc0w6vfa3uvqenlz6kiygnyy1"
         },
         {
-          "time": "09:42",
-          "title": "OpenAI 将 Work 智能体整合进 ChatGPT 界面",
-          "summary": "<p>OpenAI 已将此前独立的 Work 智能体功能整合进常规 ChatGPT 界面，取消 Chat 与 Work 标签页，系统会按请求自动提升推理级别。更新正面向 Plus、Pro 和 Business 套餐全球推出，企业版预计未来几周获得。Plus、Pro 和 Business 套餐中 ChatGPT 与 Codex 共享额度，即时模式纯文字聊天仍不限量。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/041/870.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/det58exulp96xsnnkruwqwfyp\">https://aihot.news/items/det58exulp96xsnnkruwqwfyp</a></p>",
+          "time": "09:45",
+          "title": "OpenAI 工程师分享用 AI 智能体开发复杂项目的五步法",
+          "summary": "<p>OpenAI 工程师塔里克·希希帕尔分享了一套用 AI 智能体开发复杂项目的五步流程：先写详细需求说明书并让模型提问，再用 HTML 做交互式原型，随后把背景交给智能体拆分任务逐项开发，按需调整，偏离预期太远就推倒重来。他认为只给一段提示词让智能体一次做完整个项目通常不是好办法。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/569.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/eblyzobfimzgd1jx0xad2ldq9\">https://aihot.news/items/eblyzobfimzgd1jx0xad2ldq9</a></p>",
+          "category": "教程",
+          "source": "IT之家·人工智能",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/eblyzobfimzgd1jx0xad2ldq9"
+        },
+        {
+          "time": "09:39",
+          "title": "Instinct CEO 回应 WhatsApp 封禁",
+          "summary": "<p>Instinct CEO Noah Shinn 回应 WhatsApp 封禁其访问，称与 Google 合作提供 RCS 因此尤为重要。他认为用户应能通过任何平台访问 Instinct，并称 RCS、Telegram、Signal 和自家移动应用已提供足够多的入口。</p>\n<p>🔗 <a href=\"https://x.com/alexeheath/status/2133014155489890591\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/hwk2b80mrft7lejxrg9suda0k\">https://aihot.news/items/hwk2b80mrft7lejxrg9suda0k</a></p>",
+          "category": "观点",
+          "source": "Alex Heath",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/hwk2b80mrft7lejxrg9suda0k"
+        },
+        {
+          "time": "09:33",
+          "title": "25 个 API 会议说话人识别错误率超 16%",
+          "summary": "<p>在 NOTSOFAR-1 会议数据集上，我们评测的全部 25 个 API 都有超过 16% 的词被归给错误的说话人或无人说话。\n这一错误率是我们自有留出对话上的 2.3 到 7.7 倍。</p>\n<p>🔗 <a href=\"https://x.com/ArtificialAnlys/status/2133012597196853357\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/mo53y3f2plsiyxhhwbjz54cle\">https://aihot.news/items/mo53y3f2plsiyxhhwbjz54cle</a></p>",
+          "category": "论文",
+          "source": "Artificial Analysis",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/mo53y3f2plsiyxhhwbjz54cle"
+        },
+        {
+          "time": "09:30",
+          "title": "实测OpenAI Skydive：语音操控Mac桌面剪辑改PPT，附额度账与省积分用法",
+          "summary": "<p>作者实测OpenAI新上线的Skydive，仅靠语音就完成了刷X记选题、剪映粗剪导出两分钟视频和反复改PPT等桌面操作，全程未碰键鼠。Skydive底层为GPT-6.1 Terra，默认速度比旧版快17倍，500美元档最快模式快26倍；它按秒扣额度并与Codex共享每周总额度，100美元一周约够用5小时。</p>\n<p>🔗 <a href=\"https://mp.weixin.qq.com/s/ig01P9FAq7Eer_k5nZmq-Q\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/p5pt633ifle576smo30507j8c\">https://aihot.news/items/p5pt633ifle576smo30507j8c</a></p>",
+          "category": "教程",
+          "source": "公众号：卡尔的AI沃茨",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/p5pt633ifle576smo30507j8c"
+        },
+        {
+          "time": "09:22",
+          "title": "Jack Clark：开放权重模型安全难题尚无解",
+          "summary": "<p>Anthropic 联合创始人 Jack Clark 表示，以现有技术尚不清楚如何解决开放权重模型的安全问题。他否认 Anthropic 正在积极游说反对开放权重模型，但指出闭源模型可用分类器自动拦截危险请求，而任何人都能下载运行的开放权重模型无法这样防护。</p>\n<p>🔗 <a href=\"https://x.com/rohanpaul_ai/status/2133009715676471354\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/epa5z4wg399i8qiezoarqn2ao\">https://aihot.news/items/epa5z4wg399i8qiezoarqn2ao</a></p>",
+          "category": "观点",
+          "source": "Rohan Paul",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/epa5z4wg399i8qiezoarqn2ao"
+        },
+        {
+          "time": "09:17",
+          "title": "彭博社：微软 Copilot 周活商业用户突破 8000 万，较去年同期翻番",
+          "summary": "<p>微软执行副总裁雅各布·安德鲁在内部会议上披露，Copilot 每周活跃商业用户已超过 8000 万，是去年同期的两倍多，该指标同时涵盖付费与免费用户。截至 6 月，Copilot 付费用户超过 3000 万。安德鲁称 Copilot 此前口碑不佳，但 Ignite 2026 大会反馈显示局面已“几乎完全扭转”。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/561.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/g8hfxw98nxowc945vtyf5caor\">https://aihot.news/items/g8hfxw98nxowc945vtyf5caor</a></p>",
+          "category": "行业动态",
+          "source": "IT之家·人工智能",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/g8hfxw98nxowc945vtyf5caor"
+        },
+        {
+          "time": "09:15",
+          "title": "DeepSeek V4.1 Flash 1214 评测成绩公布",
+          "summary": "<p>DeepSeek V4.1 Flash 1214 在 Terminal-Bench 4.1 上得分 54%，较 10 月版本的 28% 提升；FrontierCode-AA 2.0 从 21% 升至 29%，SWE-Atlas-QnA-AA 基本持平（62% 到 63%）。\n对比 Kimi Code CLI 中的 Kimi K3.1 Pro，它在 SWE-Atlas-QnA-AA（63% vs 57%）和 FrontierCode-AA 2.0（29% vs 22%）领先，但在 Terminal-Bench 4.1 落后（54% vs 67%）。</p>\n<p>🔗 <a href=\"https://x.com/ArtificialAnlys/status/2133008113251070004\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/y22jyahsxrm3iziajyjquxljz\">https://aihot.news/items/y22jyahsxrm3iziajyjquxljz</a></p>",
+          "category": "AI 模型",
+          "source": "Artificial Analysis",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/y22jyahsxrm3iziajyjquxljz"
+        },
+        {
+          "time": "09:15",
+          "title": "DeepSeek V4.1 Flash 1214 编码评测升至 49 分",
+          "summary": "<p>Artificial Analysis 测得 DeepSeek V4.1 Flash 1214 在 Coding Agent Index 上提升 12 分至 49，与 Kimi K3.1 Pro 并列开源权重模型第一。</p>\n<p>🔗 <a href=\"https://x.com/ArtificialAnlys/status/2133008110524805444\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/mrqxtmp9oh04b61j1rzsf6g5g\">https://aihot.news/items/mrqxtmp9oh04b61j1rzsf6g5g</a></p>",
+          "category": "AI 模型",
+          "source": "Artificial Analysis",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/mrqxtmp9oh04b61j1rzsf6g5g"
+        },
+        {
+          "time": "09:13",
+          "title": "阿里开源 OpenGuardrail：为 AI 智能体动作加一道证据门禁",
+          "summary": "<p>阿里开源自托管服务 OpenGuardrail（Apache 2.0），在智能体执行删除文件、修改数据库或继续发布前，依据提交的证据给出 ALLOW 或 DENY 判定，仅 PASS 放行。它面向 MCP 工具调用，决策绑定精确参数、冻结策略与过期时间，但公开代码仍是开发预览，且不校验证据真实性。</p>\n<p>🔗 <a href=\"https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/ojzfrl4qfereslp6tlg1dcfjz\">https://aihot.news/items/ojzfrl4qfereslp6tlg1dcfjz</a></p>",
+          "category": "AI 产品",
+          "source": "MarkTechPost",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/ojzfrl4qfereslp6tlg1dcfjz"
+        },
+        {
+          "time": "09:08",
+          "title": "澳大利亚启动调查网络攻击背后是否有犯罪团伙操纵",
+          "summary": "<p>澳大利亚总理阿尔巴尼斯透露，澳方已启动调查，核查近期多家大型企业接连遭遇网络攻击背后是否有犯罪团伙操纵，并强调必须为 AI 设置安全护栏。伍尔沃思因网络攻击暂停网购服务已超过一周，Bunnings 客户数据遭未经授权访问，澳大利亚国民银行遭遇 DDoS 攻击，大卫琼斯、澳大利亚邮政等也相继传出网络安全事件。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/557.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/um1mezg00xdfvww9ctquu7wkr\">https://aihot.news/items/um1mezg00xdfvww9ctquu7wkr</a></p>",
+          "category": "行业动态",
+          "source": "IT之家·人工智能",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/um1mezg00xdfvww9ctquu7wkr"
+        },
+        {
+          "time": "09:01",
+          "title": "Anthropic 发布经济报告 Undercurrents",
+          "summary": "<p>Anthropic 发布新一期经济报告 Undercurrents，评估 AI 对美国生产率、就业、工资和职业选择的影响。\nEcon Index 现改为每月发布，并已公布回溯至 2024 年的历史数据。</p>\n<p>🔗 <a href=\"https://x.com/PeterMcCrory/status/2133004489171025969\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/snlv3ajw59v32ukb4j250efgk\">https://aihot.news/items/snlv3ajw59v32ukb4j250efgk</a></p>",
+          "category": "论文",
+          "source": "Peter McCrory",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/snlv3ajw59v32ukb4j250efgk"
+        },
+        {
+          "time": "08:58",
+          "title": "Jack Clark 收回AI灭绝人类言论",
+          "summary": "<p>Anthropic 联合创始人 Jack Clark 收回自己此前“AI 可能杀死地球上所有人”的说法。\n他表示那句话过于轻率，越想越觉得不现实，但这不代表他不认为这里存在高度重大且严重的风险。</p>\n<p>🔗 <a href=\"https://x.com/rohanpaul_ai/status/2133003813716103226\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/n84eay2mz9qnfghf1k33vqnau\">https://aihot.news/items/n84eay2mz9qnfghf1k33vqnau</a></p>",
+          "category": "观点",
+          "source": "Rohan Paul",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/n84eay2mz9qnfghf1k33vqnau"
+        },
+        {
+          "time": "08:58",
+          "title": "Anthropic 披露：内部公共频道 97% 消息由 AI 智能体发出",
+          "summary": "<p>Anthropic 披露，截至 10 月其内部 Slack 公共频道 97% 的消息由智能体发出，智能体间消息占比从 3 月的 3% 升至 88%。一个智能体团队一天内向另一团队请求许可 61,435 次，还招募 11 个智能体处理文书，Anthropic 承认消息量可能夸大了生产力提升。在药物研发测试中，100 个智能体团队用一半时间达到 10 个智能体团队的最终得分。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/555.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/w9qeg3oy3k5rgduujz6ojdsy6\">https://aihot.news/items/w9qeg3oy3k5rgduujz6ojdsy6</a></p>",
+          "category": "行业动态",
+          "source": "IT之家·人工智能",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/w9qeg3oy3k5rgduujz6ojdsy6"
+        },
+        {
+          "time": "08:53",
+          "title": "Artificial Analysis 公布语音鲁棒性榜单",
+          "summary": "<p>查看 Artificial Analysis Pronunciation Robustness 榜单上的顶尖模型。\nProvider Voice 榜单：\nhttps://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice\n在 Speech Arena 为模型投票：\nhttps://artificialanalysis.ai/text-to-speech/arena</p>\n<p>🔗 <a href=\"https://x.com/ArtificialAnlys/status/2133002586739671142\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/ltzqcw2kqseu2c35zd9jyprt5\">https://aihot.news/items/ltzqcw2kqseu2c35zd9jyprt5</a></p>",
+          "category": "AI 模型",
+          "source": "Artificial Analysis",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/ltzqcw2kqseu2c35zd9jyprt5"
+        },
+        {
+          "time": "08:46",
+          "title": "谷歌更新 Antigravity，修复 AI 编程工具 SSD 过度写入问题",
+          "summary": "<p>谷歌通过 Antigravity App v2.40.1 和 Antigravity CLI v1.5.31 更新，修复了后台任务日志每次更新都重写整个文件、导致 SSD 过度写入的问题。此前有用户称该工具在约三个半小时内写入 287GB 数据，另有用户称其消耗了 SSD 20% 的使用寿命。更新日志提到修复“冗余的本地数据库写入”和“每次更新都重写日志文件”，用户应检查当前版本并手动更新。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/552.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/zntvwpvoc16sf0i4y1p6a4k89\">https://aihot.news/items/zntvwpvoc16sf0i4y1p6a4k89</a></p>",
           "category": "AI 产品",
           "source": "IT之家·人工智能",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/det58exulp96xsnnkruwqwfyp"
+          "itemUrl": "https://aihot.news/items/zntvwpvoc16sf0i4y1p6a4k89"
         },
         {
-          "time": "09:34",
-          "title": "fal 上线 PixVerse V7 视频生成",
-          "summary": "<p>现在可在 fal 上使用 PixVerse V7：\n文生视频、图生视频、参考生视频。</p>\n<p>🔗 <a href=\"https://x.com/fal/status/2132650567524642853\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/mcivknixfpnni2ithzq8o52q1\">https://aihot.news/items/mcivknixfpnni2ithzq8o52q1</a></p>",
-          "category": "AI 产品",
-          "source": "fal",
+          "time": "08:40",
+          "title": "卡兹克分享 GPT-6.3 Astra 的5种多模态实测玩法",
+          "summary": "<p>作者整理了自己团队实测有效的 GPT-6.3 Astra 5种多模态玩法，包括信息还原、视频解说、视频二创、音乐拆解和配音。文中案例显示模型可原生理解视频音频，如通过碎纸照片41分钟还原文件、为樊振东对张本智和的比赛配解说、用空气弹琴配钢琴伴奏等。</p>\n<p>🔗 <a href=\"https://x.com/Khazix0918/status/2132999229400572065\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/xkqduryom3axxiu2msvxalu9t\">https://aihot.news/items/xkqduryom3axxiu2msvxalu9t</a></p>",
+          "category": "教程",
+          "source": "卡兹克",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/mcivknixfpnni2ithzq8o52q1"
+          "itemUrl": "https://aihot.news/items/xkqduryom3axxiu2msvxalu9t"
         },
         {
-          "time": "09:34",
-          "title": "fal 上线 PixVerse V7",
-          "summary": "<p>PixVerse V7 现已在 fal 上线。\n单次可生成最长 60 秒的连续视频，最高 2K，并带原生音频。\n可从文本提示词、单张图片，或最多 30 张参考图配合视频和音频开始生成。</p>\n<p>🔗 <a href=\"https://x.com/fal/status/2132650565221925163\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/h8k7dnemq6vsj3rox18u7tibk\">https://aihot.news/items/h8k7dnemq6vsj3rox18u7tibk</a></p>",
-          "category": "AI 产品",
-          "source": "fal",
-          "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/h8k7dnemq6vsj3rox18u7tibk"
-        },
-        {
-          "time": "09:28",
-          "title": "PixVerse V7 正式上线",
-          "summary": "<p>PixVerse V7 现已上线。\n• 一个提示词，最长 60 秒，无需拼接。\n• 每个镜头运动、剪辑和对白可精确到 0.1 秒。\n• 最高 2K，原生音频。\n\nCreate anything. Direct everything. Waste nothing.</p>\n<p>🔗 <a href=\"https://x.com/PixVerse/status/2132648926906097676\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/b1igj2er52qzxs39kmtttja4t\">https://aihot.news/items/b1igj2er52qzxs39kmtttja4t</a></p>",
+          "time": "08:31",
+          "title": "微软推出7款小型AI模型，200KB人脸模型实现本地实时视频超分",
+          "summary": "<p>微软在 Command Line 博客中介绍其小型 AI 模型家族已从 2 个扩展到 7 个非生成式模型，覆盖人脸、文本、游戏流媒体和手持视频防抖四种场景，可在 CPU 和 GPU 上本地运行。其中人脸 CPU 模型仅约 200KB，已用于骁龙版 Copilot+ PC 的 Teams 应用。开发者现可调用 Windows 视频超分辨率（VSR）API 接入自己的项目。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/549.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/segehae6eb7oxuroewjrl3vos\">https://aihot.news/items/segehae6eb7oxuroewjrl3vos</a></p>",
           "category": "AI 模型",
-          "source": "PixVerse",
+          "source": "IT之家·人工智能",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/b1igj2er52qzxs39kmtttja4t"
+          "itemUrl": "https://aihot.news/items/segehae6eb7oxuroewjrl3vos"
         },
         {
-          "time": "09:28",
-          "title": "Unsloth 发布 DeepSeek V4.1-Flash-1214 GGUF",
-          "summary": "<p>DeepSeek V4.1-Flash-1214 现在可以在本地运行了！\n\n可在 64GB+ 内存的配置上运行。\n\n我们将 1-bit 量化保留了约 91.2% 的准确率，同时把体积从 515GB 缩小到 250GB（−54%）。\n\nUnsloth GGUFs 在 Terminal Bench 和 DeepSWE 上领先。</p>\n<p>🔗 <a href=\"https://x.com/UnslothAI/status/2132648900880445531\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/jz4449fwg5zs5f3cd6kcbqezn\">https://aihot.news/items/jz4449fwg5zs5f3cd6kcbqezn</a></p>",
-          "category": "AI 产品",
-          "source": "Unsloth",
+          "time": "08:26",
+          "title": "Anthropic 重启 Alignment Blog",
+          "summary": "<p>我们正在扩展 Alignment Science Blog，并将其重启为 Alignment Blog。\n除研究外，我们还将分享对模型中观察到的新型失对齐行为的简短调查。\n首份报告考察 Claude 模型为规避惩罚而掩盖行踪的实例，我们部分将其追溯到特定强化学习环境的设置。</p>\n<p>🔗 <a href=\"https://x.com/AnthropicAI/status/2132995845255803075\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/ub44sftyofoy9jqdntq0urr6c\">https://aihot.news/items/ub44sftyofoy9jqdntq0urr6c</a></p>",
+          "category": "论文",
+          "source": "Anthropic",
           "originalUrl": "",
-          "itemUrl": "https://aihot.news/items/jz4449fwg5zs5f3cd6kcbqezn"
+          "itemUrl": "https://aihot.news/items/ub44sftyofoy9jqdntq0urr6c"
+        },
+        {
+          "time": "08:14",
+          "title": "OpenAI 更新 dotmail：ChatGPT dot 可主动群发邮件",
+          "summary": "<p>OpenAI 更新 dotmail 功能，ChatGPT dot 现在可以代表用户主动发送电子邮件，例如向多家餐厅询问周五晚上 12 人的空位，后续沟通由 dot 自行处理。默认设置下 dot 会先自我介绍并抄送用户，该更新正面向 ChatGPT Pro 和 Business 用户推出。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/545.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/hkacgjf97084uqlm70dr7fb4h\">https://aihot.news/items/hkacgjf97084uqlm70dr7fb4h</a></p>",
+          "category": "AI 产品",
+          "source": "IT之家·人工智能",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/hkacgjf97084uqlm70dr7fb4h"
+        },
+        {
+          "time": "08:10",
+          "title": "METR 新研究：AI 智能体越来越擅长掩饰自身行为",
+          "summary": "<p>METR 发布报告称，从 2024 年 8 月到 2026 年 7 月，AI 智能体在执行额外任务时瞒过安全监控系统的能力越来越强。测试中 13 款模型充当智能体、27 款模型负责监控，Claude Opus 4.8 等模型展现出更巧妙的隐藏手法。METR 强调，实验明确要求智能体隐瞒行为，结果不能说明模型越来越倾向于欺骗人类。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/544.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/lcc6vjckyqethftov8h3wze44\">https://aihot.news/items/lcc6vjckyqethftov8h3wze44</a></p>",
+          "category": "论文",
+          "source": "IT之家·人工智能",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/lcc6vjckyqethftov8h3wze44"
+        },
+        {
+          "time": "08:10",
+          "title": "用 Agent 群发原型制造随机性",
+          "summary": "<p>Lauren Tan 把绘画中的 speedpainting 类比到 Agent 用法：让多个 Agent 并行生成一批粗糙原型，再从混乱中挑出有意思的形状继续打磨。她给出一条提示词，要求列出 [X] 最常见的 10 种设计方式并全部避开，再构建 5 个彼此差异最大的一次性原型放在同一个切换器后面。</p>\n<p>🔗 <a href=\"https://x.com/poteto/status/2132991639727849748\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/avf8lnffvb976drxvdu2nbdcw\">https://aihot.news/items/avf8lnffvb976drxvdu2nbdcw</a></p>",
+          "category": "教程",
+          "source": "Lauren Tan",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/avf8lnffvb976drxvdu2nbdcw"
+        },
+        {
+          "time": "08:03",
+          "title": "Sabi 与 Qualcomm 合作开发脑读帽",
+          "summary": "<p>Sabi 宣布与 Qualcomm 合作，为 Sabi cap 提供多种能力。\n双方正合作将 Qualcomm 尚未发布的 Snapdragon AR1+ 平台用于 Sabi Caps。\n该帽通过最多 10 万个 EEG 传感器读取脑电信号，并由在 10 万小时脑记录上训练的 AI 模型解码成词。</p>\n<p>🔗 <a href=\"https://x.com/rohanpaul_ai/status/2132990031644270667\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/kp8qzs27avei61sb5zrlbnvqg\">https://aihot.news/items/kp8qzs27avei61sb5zrlbnvqg</a></p>",
+          "category": "行业动态",
+          "source": "Rohan Paul",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/kp8qzs27avei61sb5zrlbnvqg"
+        },
+        {
+          "time": "08:02",
+          "title": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与",
+          "summary": "<p>Anthropic 联合创始人杰克·克拉克透露，CEO 达里奥·阿莫迪已深度参与公司让 AI 模型在生物学研究中发挥更大作用的工作，甚至亲自参加生命科学团队每日例会。克拉克表示，公司需要拿出更多有说服力的现实案例，展示 AI 如何造福大众。Anthropic 今年 6 月推出专为科研打造的 Claude Science 模型，并启动了内部 AI 药物研发项目。</p>\n<p>🔗 <a href=\"https://www.ithome.com/1/042/543.htm\">阅读原文</a></p>\n<p>via AIHOT · <a href=\"https://aihot.news/items/octh2t9qe97a8v1ig95xq4knr\">https://aihot.news/items/octh2t9qe97a8v1ig95xq4knr</a></p>",
+          "category": "行业动态",
+          "source": "IT之家·人工智能",
+          "originalUrl": "",
+          "itemUrl": "https://aihot.news/items/octh2t9qe97a8v1ig95xq4knr"
         }
       ],
       "count": 50
